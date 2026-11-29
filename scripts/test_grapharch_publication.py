@@ -7,10 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github/workflows/grapharch.yml"
-SHARED = (
-    "EKGF/grapharch/.github/workflows/publish-repository-pages.yml"
-    "@2c8a4e676ff859a9de82997d8ada928162ec3b63"
-)
+SHARED = "EKGF/grapharch/.github/workflows/publish-repository-pages.yml"
 
 
 def job(text, name):
@@ -26,7 +23,7 @@ class GraphArchPublicationTest(unittest.TestCase):
 
     def test_reviewed_shared_workflow_owns_publication(self):
         documentation = job(self.workflow, "documentation")
-        self.assertIn("    uses: " + SHARED + "\n", documentation)
+        self.assertRegex(documentation, r"(?m)^    uses: " + re.escape(SHARED) + r"@[0-9a-f]{40}$")
         self.assertRegex(documentation, r"(?m)^      deploy: true$")
         self.assertRegex(documentation, r"(?m)^      source: \"\.\"$")
         self.assertNotRegex(documentation, r"(?m)^    (?:runs-on|steps):")

@@ -11,26 +11,24 @@ permissions:
   contents: read
 
 jobs:
-  documentation:
+  publication-contract:
     runs-on: ubuntu-24.04
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Install GraphArch
-        id: grapharch
-        uses: EKGF/grapharch@7658a95413d0cda7638ff1880f24624586d5876e # v0.2.41
-        with:
-          mode: install
-      - name: Build the documentation site
-        env:
-          GRAPHARCH: ${{ steps.grapharch.outputs.binary-path }}
-          GRAPHARCH_SOURCE: "."
-        run: |
-          "$GRAPHARCH" build --offline --output "$RUNNER_TEMP/grapharch-output" -- "$GRAPHARCH_SOURCE" || exit $?
-          test -f "$RUNNER_TEMP/grapharch-output/site/index.html"
-      - uses: actions/upload-artifact@v7
-        with:
-          name: grapharch-website
-          path: ${{ runner.temp }}/grapharch-output/site
-          if-no-files-found: error
+      - name: Verify the shared Pages publication contract
+        run: python3 -m unittest discover -s scripts -p test_grapharch_publication.py -v
+
+  documentation:
+    needs: publication-contract
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: EKGF/grapharch/.github/workflows/publish-repository-pages.yml@2c8a4e676ff859a9de82997d8ada928162ec3b63
+    with:
+      source: "."
+      deploy: true

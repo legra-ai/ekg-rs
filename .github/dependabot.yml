@@ -16,7 +16,7 @@ updates:
       - patch
   allow:
   - dependency-type: all
-  versioning-strategy: increase
+  versioning-strategy: auto
   open-pull-requests-limit: 5
   labels:
   - dependencies

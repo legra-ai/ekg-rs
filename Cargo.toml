@@ -146,7 +146,7 @@ iri-string = { version = "0.7.14", default-features = false, features = [
     "serde",
     "alloc",
 ] }
-iref = { version = "4.2.0", default-features = false, features = ["serde", "std"] }
+iref = { version = "5.0.0", default-features = false, features = ["serde", "std"] }
 static-iref = "3.0.0"
 url = "2.5.8"
 #

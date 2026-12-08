@@ -231,7 +231,7 @@ hyper-util = { version = "0.1.20", default-features = false, features = [
     "client-legacy",
     "http2",
 ] }
-salvo = { version = "0.95.2", default-features = false }
+salvo = { version = "1.2.2", default-features = false }
 salvo_core = "0.95.2"
 webpki-roots = "1.0.9"
 mime = "0.3.17"

@@ -259,4 +259,4 @@ chrono = { version = "0.4.45", features = ["serde"] }
 num_enum = "0.7.6"
 phf = { version = "0.14.0", features = ["macros"] }
 fancy-regex = { version = "0.21.0", default-features = true }
-rhusky = "0.0.6"
+rhusky = "2.0.13"

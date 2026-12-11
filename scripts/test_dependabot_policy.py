@@ -1,5 +1,6 @@
 """Dependabot merges must use the dedicated App without release authority."""
 
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -39,12 +40,23 @@ class CommitMessageTests(unittest.TestCase):
             ("fix!: unscoped update\n\nBREAKING CHANGE: Rust 1.95 is required.\n", False),
         )
         with tempfile.TemporaryDirectory() as directory:
-            message = Path(directory) / "message"
+            fixture = Path(directory)
+            subprocess.run(["git", "init", "--quiet"], cwd=fixture, check=True)
+            subprocess.run(
+                ["git", "config", "user.name", "Commit Policy Test"], cwd=fixture, check=True
+            )
+            subprocess.run(
+                ["git", "config", "user.email", "policy-test@example.invalid"],
+                cwd=fixture,
+                check=True,
+            )
+            shutil.copyfile(root / "cog.toml", fixture / "cog.toml")
+            message = fixture / "message"
             for content, allowed in cases:
                 with self.subTest(content=content):
                     message.write_text(content)
                     result = subprocess.run(
-                        [str(hook), str(message)], cwd=root, capture_output=True, text=True
+                        [str(hook), str(message)], cwd=fixture, capture_output=True, text=True
                     )
                     self.assertEqual(result.returncode == 0, allowed, result.stderr)
 

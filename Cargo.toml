@@ -249,7 +249,7 @@ reqwest-streams = { version = "0.21.0", default-features = false, features = [
 # Git Stuff
 #
 gix = { version = "0.86.0", default-features = true }
-gix-discover = { version = "0.54.0", default-features = true, features = ["sha1"] }
+gix-discover = { version = "0.58.0", default-features = true, features = ["sha1"] }
 #
 # Other Stuff
 #

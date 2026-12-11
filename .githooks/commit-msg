@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-set -euo pipefail
 
 # Usage: commit-msg <path-to-commit-message>
 MSG_FILE="$1"
@@ -16,13 +15,20 @@ if ! cog verify --file "$MSG_FILE" >/dev/null; then
   exit 1
 fi
 
-# Enforce: scope is mandatory, e.g. feat(api): ...
-# Accepts letters for type, and scope with [a-z0-9./-]
-if ! grep -E -q '^[a-z]+\([a-z0-9][a-z0-9./-]*\)(!:)?\: ' "$MSG_FILE"; then
+# Verify exactly the headline, so a body line cannot satisfy the scope check.
+if ! HEADER=$(head -n 1 "$MSG_FILE"); then
+  echo "Could not read the commit headline." >&2
+  exit 1
+fi
+
+SCOPED_HEADER='^[a-z]+\([a-z0-9][a-z0-9./-]*\)'
+if ! [[ "$HEADER" =~ ${SCOPED_HEADER}!?:\ [^[:space:]] ]]; then
   echo "Commit message must include a scope, e.g.: feat(backend): add endpoint" >&2
   exit 1
 fi
 
-exit 0
-
-
+if [[ "$HEADER" =~ ${SCOPED_HEADER}!: ]] &&
+    ! grep -Eq '^BREAKING[ -]CHANGE: [^[:space:]]' "$MSG_FILE"; then
+  echo "Breaking commits require a BREAKING CHANGE footer." >&2
+  exit 1
+fi

@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: legra-ai/github-actions/.github/actions/setup-cocogitto@c6e9b6fd91f24484f2b0fbb7f6b9ae6fb8b3dea8
       - run: python3 scripts/test_dependabot_policy.py
       - uses: dtolnay/rust-toolchain@stable
         with:
@@ -86,6 +87,11 @@ jobs:
         run: cargo test --workspace
       - name: Run doc tests
         run: cargo test --workspace --doc
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
+        with:
+          toolchain: 1.95.0
+      - name: Check the Git discovery feature at the pinned Rust version
+        run: cargo +1.95.0 check -p ekg-error --features gix
 
   # Detect version changes and prepare for release
   version-check:

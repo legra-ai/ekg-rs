@@ -11,11 +11,12 @@ pub async fn create() -> Result<ClientConfig, ekg_error::Error> {
 
     root_store.extend(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
 
-    // The .with_protocol_versions call is where we set TLS1.3. You can add
-    // rustls::version::TLS12 or replace them both with rustls::ALL_VERSIONS
-    let config = ClientConfig::builder_with_protocol_versions(ALL_VERSIONS)
-        .with_root_certificates(root_store)
-        .with_no_client_auth();
+    let config =
+        ClientConfig::builder_with_provider(rustls::crypto::aws_lc_rs::default_provider().into())
+            .with_protocol_versions(ALL_VERSIONS)
+            .expect("the AWS-LC provider must support the configured TLS protocol versions")
+            .with_root_certificates(root_store)
+            .with_no_client_auth();
 
     Ok(config)
 }

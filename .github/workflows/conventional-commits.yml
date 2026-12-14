@@ -9,4 +9,4 @@ jobs:
     name: Conventional Commit
     runs-on: ubuntu-24.04
     steps:
-      - uses: legra-ai/github-actions/.github/actions/conventional-commit@e7eb4c4c2ae75496f6a0d92ad1db160f67bccd24
+      - uses: legra-ai/github-actions/.github/actions/conventional-commit@ab558021f811c80b36a620fba83a392119cbcc89

@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: legra-ai/github-actions/.github/actions/setup-cocogitto@ab558021f811c80b36a620fba83a392119cbcc89
+      - uses: legra-ai/github-actions/.github/actions/setup-cocogitto@d5dfe6ec8e071057b413252d4696afb4c9c0dd15
       - run: python3 scripts/test_dependabot_policy.py
       - uses: dtolnay/rust-toolchain@stable
         with:

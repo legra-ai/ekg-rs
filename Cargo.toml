@@ -18,7 +18,7 @@ readme = "./README.md"
 keywords = ["ekg", "knowledge-graph", "rdf", "aws"]
 description = "Various utility Rust crates for Enterprise Knowledge Graph (EKG) architecture"
 version = "0.0.21"
-rust-version = "1.92.0"
+rust-version = "1.95.0"
 edition = "2024"
 authors = ["Jacobus Geluk <jacobus.geluk@dataroad.com>"]
 publish = true
@@ -215,7 +215,7 @@ http = "1.5.0"
 http-body-util = "0.1.5"
 rustls = { version = "0.23.43", default-features = false, features = [
     "logging",
-    "ring",
+    "aws_lc_rs",
     "tls12",
 ] }
 hyper = { version = "1.11.0", default-features = false, features = ["full"] }
@@ -231,8 +231,8 @@ hyper-util = { version = "0.1.20", default-features = false, features = [
     "client-legacy",
     "http2",
 ] }
-salvo = { version = "0.95.2", default-features = false }
-salvo_core = "0.95.2"
+salvo = { version = "1.2.2", default-features = false }
+salvo_core = "1.2.2"
 webpki-roots = "1.0.9"
 mime = "0.3.17"
 reqwest = { version = "0.13.4", default-features = false, features = [
@@ -249,7 +249,7 @@ reqwest-streams = { version = "0.21.0", default-features = false, features = [
 # Git Stuff
 #
 gix = { version = "0.86.0", default-features = true }
-gix-discover = { version = "0.54.0", default-features = true, features = ["sha1"] }
+gix-discover = { version = "0.58.0", default-features = true, features = ["sha1"] }
 #
 # Other Stuff
 #
@@ -258,5 +258,5 @@ const_format = "0.2.36"
 chrono = { version = "0.4.45", features = ["serde"] }
 num_enum = "0.7.6"
 phf = { version = "0.14.0", features = ["macros"] }
-fancy-regex = { version = "0.19.0", default-features = true }
-rhusky = "0.0.6"
+fancy-regex = { version = "0.21.0", default-features = true }
+rhusky = "2.0.14"

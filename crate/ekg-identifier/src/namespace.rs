@@ -52,7 +52,8 @@ impl Namespace {
         }
     }
 
-    /// Variation of [`declare`] that takes an [`iref::Iri`]. We may want to
+    /// Variation of [`Namespace::declare`] that takes an
+    /// [`iref::Iri`](https://docs.rs/iref/5.0.0/iref/iri/struct.Iri.html). We may want to
     /// move back to iref since iref 3 is now available which seems to have
     /// everything we need.
     pub fn declare_iref_iri(name: &str, iri: &iref::Iri) -> Result<Self, ekg_error::Error> {

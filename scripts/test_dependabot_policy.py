@@ -8,6 +8,12 @@ from pathlib import Path
 
 
 class DependabotPolicyTests(unittest.TestCase):
+    def test_use_default_labels_for_both_ecosystems(self):
+        root = Path(__file__).resolve().parents[1]
+        config = (root / ".github/dependabot.yml").read_text()
+        # Custom labels replace Dependabot's defaults and must already exist.
+        self.assertNotRegex(config, r"(?m)^\s*labels\s*:")
+
     def test_formatter_pin_matches_local_hooks(self):
         root = Path(__file__).resolve().parents[1]
         workflow = (root / ".github/workflows/ci.yml").read_text()

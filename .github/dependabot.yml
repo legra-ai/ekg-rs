@@ -18,9 +18,6 @@ updates:
   - dependency-type: all
   versioning-strategy: auto
   open-pull-requests-limit: 5
-  labels:
-  - dependencies
-  - automated
   commit-message:
     prefix: build(deps)
 - package-ecosystem: github-actions
@@ -33,8 +30,5 @@ updates:
     github-actions:
       patterns:
       - '*'
-  labels:
-  - github-actions
-  - automated
   commit-message:
     prefix: ci(deps)

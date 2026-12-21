@@ -19,7 +19,7 @@ if ! cargo +nightly-2026-10-16 fmt -- --check; then
 fi
 
 echo "Running cargo +nightly-2026-10-16 clippy..."
-if ! cargo +nightly-2026-10-16 clippy --all-targets -- -D warnings; then
+if ! cargo +nightly-2026-10-16 clippy --workspace --all-targets -- -D warnings; then
     echo "Clippy check failed."
     exit 1
 fi

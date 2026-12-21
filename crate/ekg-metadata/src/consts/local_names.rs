@@ -2,6 +2,7 @@
 
 // LN = Local name (the part of the IRI that comes after the last slash or hash)
 pub const LN_KEY: &str = "key";
+pub const LN_SLUG: &str = "slug";
 pub const LN_THEN: &str = "then";
 pub const LN_TYPE: &str = "type";
 pub const LN_WHEN: &str = "when";

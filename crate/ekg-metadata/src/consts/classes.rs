@@ -5,7 +5,6 @@ use {
     crate::{Class, consts::local_names::*},
     ekg_identifier::{
         NS_CONCEPT,
-        NS_DATASET,
         NS_DCAT,
         NS_EKGMM,
         NS_PERSONA,
@@ -20,16 +19,13 @@ use {
 // Classes
 #[rustfmt::skip]
 lazy_static! {
-    pub static ref CLASS_CONCEPT_CONCEPT: Class = Class::declare(NS_CONCEPT.clone(), LN_CONCEPT);
-    pub static ref CLASS_DATASET_DATASET: Class = Class::declare(NS_DATASET.clone(), LN_DATASET);
+    pub static ref CLASS_CONCEPT_DATA_ELEMENT_CONCEPT: Class = Class::declare(NS_CONCEPT.clone(), LN_DATA_ELEMENT_CONCEPT);
     pub static ref CLASS_DCAT_DATASET: Class = Class::declare(NS_DCAT.clone(), LN_DATASET);
     pub static ref CLASS_EKGMM_CAPABILITY: Class = Class::declare(NS_EKGMM.clone(), LN_CAPABILITY);
     pub static ref CLASS_PERSONA_PERSONA: Class = Class::declare(NS_PERSONA.clone(), LN_PERSONA);
     pub static ref CLASS_SBE_SCENARIO: Class = Class::declare(NS_SBE.clone(), LN_SCENARIO);
     pub static ref CLASS_SBE_STATE: Class = Class::declare(NS_SBE.clone(), LN_STATE);
     pub static ref CLASS_SBE_STORY_REQUEST: Class = Class::declare(NS_SBE.clone(), LN_STORY_REQUEST);
-    pub static ref CLASS_STORY_MANDATORY_PARAMETER: Class = Class::declare(NS_STORY.clone(), LN_MANDATORY_PARAMETER);
-    pub static ref CLASS_STORY_OPTIONAL_PARAMETER: Class = Class::declare(NS_STORY.clone(), LN_OPTIONAL_PARAMETER);
     pub static ref CLASS_STORY_OPTIONAL_STORY_OUTPUT: Class = Class::declare(NS_STORY.clone(), LN_OPTIONAL_STORY_OUTPUT);
     pub static ref CLASS_STORY_IMPL_SPARQL: Class = Class::declare(NS_STORY_IMPL_SPARQL.clone(), LN_STORY_SPARQL_IMPLEMENTATION);
     pub static ref CLASS_STORY_IMPL_SPARQL_ASK: Class = Class::declare(NS_STORY_IMPL_SPARQL.clone(), LN_ASK_UC);

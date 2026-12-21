@@ -8,7 +8,7 @@ lazy_static! {
     pub static ref NS_WF: Namespace = Namespace::declare(NS_PREFIX_WF, NS_IRI_WF.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_UI: Namespace = Namespace::declare(NS_PREFIX_UI, NS_IRI_UI.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_SBE: Namespace = Namespace::declare(NS_PREFIX_SBE, NS_IRI_SBE.as_str().try_into().unwrap()).unwrap();
-    pub static ref NS_API: Namespace = Namespace::declare(NS_PREFIX_API, NS_IRI_API.as_str().try_into().unwrap()).unwrap();
+    pub static ref NS_ANNOTATION: Namespace = Namespace::declare(NS_PREFIX_ANNOTATION, NS_IRI_ANNOTATION.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_DCT: Namespace = Namespace::declare(NS_PREFIX_DCT, NS_IRI_DCT.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_OWL: Namespace = Namespace::declare(NS_PREFIX_OWL, NS_IRI_OWL.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_RAW: Namespace = Namespace::declare(NS_PREFIX_RAW, NS_IRI_RAW.as_str().try_into().unwrap()).unwrap();
@@ -25,7 +25,6 @@ lazy_static! {
     pub static ref NS_STORY: Namespace = Namespace::declare(NS_PREFIX_STORY, NS_IRI_STORY.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_DATAOPS: Namespace = Namespace::declare(NS_PREFIX_DATAOPS, NS_IRI_DATAOPS.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_CONCEPT: Namespace = Namespace::declare(NS_PREFIX_CONCEPT, NS_IRI_CONCEPT.as_str().try_into().unwrap()).unwrap();
-    pub static ref NS_DATASET: Namespace = Namespace::declare(NS_PREFIX_DATASET, NS_IRI_DATASET.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_PERSONA: Namespace = Namespace::declare(NS_PREFIX_PERSONA, NS_IRI_PERSONA.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_USE_CASE: Namespace = Namespace::declare(NS_PREFIX_USE_CASE, NS_IRI_USE_CASE.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_STORY_IMPL_SPARQL: Namespace = Namespace::declare(NS_PREFIX_STORY_IMPL_SPARQL, NS_IRI_STORY_IMPL_SPARQL.as_str().try_into().unwrap()).unwrap();

@@ -144,7 +144,7 @@ fn test_count_some_stuff_in_the_store(
     tracing::info!("test_count_some_stuff_in_the_store");
     let count = ds_connection.get_triples_count(tx, FactDomain::ALL);
     assert!(count.is_ok());
-    assert_eq!(count.unwrap(), 1904);
+    assert_eq!(count.unwrap(), 1903);
 
     Ok(())
 }
@@ -178,7 +178,7 @@ fn test_cursor_with_lexical_value(
                 SELECT ?subject ?predicate ?object
                 FROM {graph}
                 WHERE {{
-                    ?subject a <https://ekgf.org/ontology/user-story/UserStory> ;
+                    ?subject a <https://ekgf.org/ontology/story#Story> ;
                         ?predicate ?object
                 }}
                 "##,
@@ -243,7 +243,7 @@ pub fn get_concept(
                     {concept_id}
                 }}
                 GRAPH {graph} {{
-                    ?concept a concept:ClassConcept ; concept:key ?key .
+                    ?concept a concept:DataElementConcept ; concept:key ?key .
                     OPTIONAL {{
                         ?concept rdfs:label ?label
                     }} .

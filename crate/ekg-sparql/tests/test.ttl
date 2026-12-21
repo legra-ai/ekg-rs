@@ -1,4 +1,5 @@
 @base <https://placeholder.kg/id/> .
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix auth: <https://ekgf.org/ontology/authorization#> .
 @prefix concept: <https://ekgf.org/ontology/concept#> .
 @prefix data-mig: <https://ekgf.org/ontology/data-migration/> .
@@ -22,7 +23,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sdlc: <https://ekgf.org/ontology/software-development-life-cycle#> .
 @prefix story-svc: <https://ekgf.org/ontology/ekg-platform-story-service/> .
-@prefix story: <https://ekgf.org/ontology/user-story/> .
+@prefix story: <https://ekgf.org/ontology/story#> .
 @prefix temporality: <https://ekgf.org/ontology/temporality/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 @prefix user-account: <https://ekgf.org/ontology/user-account/> .
@@ -31,7 +32,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <concept-legacy-id>
-    a concept:PropertyConcept ;
+    a concept:DataElementConcept ;
     rdfs:label "Legacy ID" ;
     rdfs:comment "Represents the primary key that is being used in the original data source" ;
     concept:key "legacyId" ;
@@ -39,32 +40,33 @@
     concept:raw raw:legacyId ;
     concept:raw raw:referenceId ;
     prov:editorialNote "TODO: Link to the appropriate property" ;
-    use-case:isUsedInUseCase <use-case-identity> ;
+    concept:usedInUseCase <use-case-identity> ;
 .
 <story-get-user-groups-emails>
-    a story:UserStory ;
+    a story:Story ;
     sdlc:developmentLifecycleStatus sdlc:Development ;
-    story:key "get-user-groups-emails" ;
+    annotation:slug "get-user-groups-emails" ;
     rdfs:label "Get user groups and email for notifications service emailing " ;
-    use-case:usedIn <use-case-identity> ;
-    story:hasPersona <persona-named-user> ;
+    story:partOfUseCase <use-case-identity> ;
+    story:playedBy <persona-named-user> ;
     story-svc:sparqlStatementFileName "user-story.sparql" ;
     story-svc:shouldBeSuppliedBy <ekg-platform-story-service> ;
     story:isSingular false ;
     story:isUpdate false ;
-    story:hasInput
+    story:hasInputConcept
         [
             concept:hasConcept <concept-user-group> ;
-            a story:OptionalParameter ;
+            a story:StoryInput ;
+            story:isMandatory false ;
         ] ;
-    story:hasOutput [ concept:hasConcept <concept-graph> ] ;
-    story:hasOutput [ concept:hasConcept <concept-user-group> ] ;
-    story:hasOutput
+    story:hasOutputConcept [ concept:hasConcept <concept-graph> ] ;
+    story:hasOutputConcept [ concept:hasConcept <concept-user-group> ] ;
+    story:hasOutputConcept
         [
             concept:hasConcept <concept-user-group-label> ;
             a story:OptionalStoryOutput ;
         ] ;
-    story:hasOutput
+    story:hasOutputConcept
         [
             concept:hasConcept <concept-user-group-email> ;
             a story:OptionalStoryOutput ;
@@ -79,6 +81,5 @@
   such as a Legal Entity with its LEI, its various primary keys from various legacy systems,
   its commercial registry number and so forth.
   """ ;
-    use-case:isComponentOf <use-case-legal-entity-management> ;
-    use-case:usesConcept <concept-legacy-id> ;
+    use-case:partOf <use-case-legal-entity-management> ;
 .

@@ -8,7 +8,7 @@ lazy_static! {
     pub static ref NS_IRI_WF: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/workflow-definition#").unwrap();
     pub static ref NS_IRI_UI: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/user-interface#").unwrap();
     pub static ref NS_IRI_SBE: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/specification-by-example#").unwrap();
-    pub static ref NS_IRI_API: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/api#").unwrap();
+    pub static ref NS_IRI_ANNOTATION: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/annotation#").unwrap();
     pub static ref NS_IRI_DCT: StaticIRI = StaticIRI::try_from("http://purl.org/dc/terms/").unwrap();
     pub static ref NS_IRI_OWL: StaticIRI = StaticIRI::try_from("http://www.w3.org/2002/07/owl#").unwrap();
     pub static ref NS_IRI_RAW: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/raw#").unwrap();
@@ -25,7 +25,6 @@ lazy_static! {
     pub static ref NS_IRI_EKGMM: StaticIRI = StaticIRI::try_from("https://ekgf.github.io/ekglib/ontology/maturity-model#").unwrap();
     pub static ref NS_IRI_CONCEPT: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/concept#").unwrap();
     pub static ref NS_IRI_DATAOPS: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/dataops#").unwrap();
-    pub static ref NS_IRI_DATASET: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/dataset#").unwrap();
     pub static ref NS_IRI_PERSONA: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/persona#").unwrap();
     pub static ref NS_IRI_USE_CASE: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/use-case#").unwrap();
     pub static ref NS_IRI_STORY_IMPL_SPARQL: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/story-impl-sparql#").unwrap();

@@ -13,7 +13,7 @@ use {
     std::str::FromStr,
 };
 use {
-    ekg_identifier::{NS_CONCEPT, NS_SKOS},
+    ekg_identifier::{NS_DATA_ELEMENT, NS_SKOS},
     ekg_metadata::{Graph, Literal, Namespace, consts::APPLICATION_N_QUADS},
     ekg_sparql::rdfox::{
         DataStore,
@@ -230,7 +230,7 @@ pub fn get_concept(
 ) -> Result<Statement, ekg_error::Error> {
     let prefixes = Prefixes::builder()
         .default_namespaces()
-        .declare(&NS_CONCEPT)
+        .declare(&NS_DATA_ELEMENT)
         .declare(&NS_SKOS)
         .build()?;
 
@@ -243,7 +243,7 @@ pub fn get_concept(
                     {concept_id}
                 }}
                 GRAPH {graph} {{
-                    ?concept a concept:DataElementConcept ; concept:key ?key .
+                    ?concept a data-element:DataElement ; data-element:key ?key .
                     OPTIONAL {{
                         ?concept rdfs:label ?label
                     }} .
@@ -251,13 +251,13 @@ pub fn get_concept(
                         ?concept rdfs:comment ?comment
                     }} .
                     OPTIONAL {{
-                        ?concept concept:rdfsClass ?rdfs_class
+                        ?concept data-element:rdfsClass ?rdfs_class
                     }} .
                     OPTIONAL {{
-                        ?concept concept:type ?data_type
+                        ?concept data-element:type ?data_type
                     }} .
                     OPTIONAL {{
-                        ?concept concept:predicate ?predicate
+                        ?concept data-element:predicate ?predicate
                     }} .
                 }}
             }}

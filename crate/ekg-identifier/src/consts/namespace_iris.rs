@@ -23,7 +23,7 @@ lazy_static! {
     pub static ref NS_IRI_RDFOX: StaticIRI = StaticIRI::try_from("http://oxfordsemantic.tech/RDFox#").unwrap();
     pub static ref NS_IRI_STORY: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/story#").unwrap();
     pub static ref NS_IRI_EKGMM: StaticIRI = StaticIRI::try_from("https://ekgf.github.io/ekglib/ontology/maturity-model#").unwrap();
-    pub static ref NS_IRI_CONCEPT: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/concept#").unwrap();
+    pub static ref NS_IRI_DATA_ELEMENT: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/data-element#").unwrap();
     pub static ref NS_IRI_DATAOPS: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/dataops#").unwrap();
     pub static ref NS_IRI_PERSONA: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/persona#").unwrap();
     pub static ref NS_IRI_USE_CASE: StaticIRI = StaticIRI::try_from("https://ekgf.org/ontology/use-case#").unwrap();

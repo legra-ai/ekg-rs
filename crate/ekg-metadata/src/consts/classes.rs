@@ -4,7 +4,7 @@
 use {
     crate::{Class, consts::local_names::*},
     ekg_identifier::{
-        NS_CONCEPT,
+        NS_DATA_ELEMENT,
         NS_DCAT,
         NS_EKGMM,
         NS_PERSONA,
@@ -19,7 +19,7 @@ use {
 // Classes
 #[rustfmt::skip]
 lazy_static! {
-    pub static ref CLASS_CONCEPT_DATA_ELEMENT_CONCEPT: Class = Class::declare(NS_CONCEPT.clone(), LN_DATA_ELEMENT_CONCEPT);
+    pub static ref CLASS_DATA_ELEMENT_DATA_ELEMENT: Class = Class::declare(NS_DATA_ELEMENT.clone(), LN_DATA_ELEMENT);
     pub static ref CLASS_DCAT_DATASET: Class = Class::declare(NS_DCAT.clone(), LN_DATASET);
     pub static ref CLASS_EKGMM_CAPABILITY: Class = Class::declare(NS_EKGMM.clone(), LN_CAPABILITY);
     pub static ref CLASS_PERSONA_PERSONA: Class = Class::declare(NS_PERSONA.clone(), LN_PERSONA);

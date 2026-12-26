@@ -24,7 +24,7 @@ lazy_static! {
     pub static ref NS_RDFOX: Namespace = Namespace::declare(NS_PREFIX_RDFOX, NS_IRI_RDFOX.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_STORY: Namespace = Namespace::declare(NS_PREFIX_STORY, NS_IRI_STORY.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_DATAOPS: Namespace = Namespace::declare(NS_PREFIX_DATAOPS, NS_IRI_DATAOPS.as_str().try_into().unwrap()).unwrap();
-    pub static ref NS_CONCEPT: Namespace = Namespace::declare(NS_PREFIX_CONCEPT, NS_IRI_CONCEPT.as_str().try_into().unwrap()).unwrap();
+    pub static ref NS_DATA_ELEMENT: Namespace = Namespace::declare(NS_PREFIX_DATA_ELEMENT, NS_IRI_DATA_ELEMENT.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_PERSONA: Namespace = Namespace::declare(NS_PREFIX_PERSONA, NS_IRI_PERSONA.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_USE_CASE: Namespace = Namespace::declare(NS_PREFIX_USE_CASE, NS_IRI_USE_CASE.as_str().try_into().unwrap()).unwrap();
     pub static ref NS_STORY_IMPL_SPARQL: Namespace = Namespace::declare(NS_PREFIX_STORY_IMPL_SPARQL, NS_IRI_STORY_IMPL_SPARQL.as_str().try_into().unwrap()).unwrap();

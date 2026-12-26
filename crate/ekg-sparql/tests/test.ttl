@@ -1,7 +1,7 @@
 @base <https://placeholder.kg/id/> .
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix auth: <https://ekgf.org/ontology/authorization#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data-mig: <https://ekgf.org/ontology/data-migration/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix document: <https://ekgf.org/ontology/document/> .
@@ -32,15 +32,15 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <concept-legacy-id>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy ID" ;
     rdfs:comment "Represents the primary key that is being used in the original data source" ;
-    concept:key "legacyId" ;
-    concept:type xsd:string ;
-    concept:raw raw:legacyId ;
-    concept:raw raw:referenceId ;
+    data-element:key "legacyId" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:legacyId ;
+    data-element:raw raw:referenceId ;
     prov:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 <story-get-user-groups-emails>
     a story:Story ;
@@ -53,22 +53,22 @@
     story-svc:shouldBeSuppliedBy <ekg-platform-story-service> ;
     story:isSingular false ;
     story:isUpdate false ;
-    story:hasInputConcept
+    story:input
         [
-            concept:hasConcept <concept-user-group> ;
+            data-element:dataElement <concept-user-group> ;
             a story:StoryInput ;
             story:isMandatory false ;
         ] ;
-    story:hasOutputConcept [ concept:hasConcept <concept-graph> ] ;
-    story:hasOutputConcept [ concept:hasConcept <concept-user-group> ] ;
-    story:hasOutputConcept
+    story:output [ data-element:dataElement <concept-graph> ] ;
+    story:output [ data-element:dataElement <concept-user-group> ] ;
+    story:output
         [
-            concept:hasConcept <concept-user-group-label> ;
+            data-element:dataElement <concept-user-group-label> ;
             a story:OptionalStoryOutput ;
         ] ;
-    story:hasOutputConcept
+    story:output
         [
-            concept:hasConcept <concept-user-group-email> ;
+            data-element:dataElement <concept-user-group-email> ;
             a story:OptionalStoryOutput ;
         ] ;
 .

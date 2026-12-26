@@ -1,6 +1,6 @@
 @base <https://placeholder.kg/id/> .
 @prefix auth: <https://ekgf.org/ontology/authorization#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data-mig: <https://ekgf.org/ontology/data-migration/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix document: <https://ekgf.org/ontology/document/> .
@@ -27,2772 +27,2772 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <concept-legacy-id>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy ID" ;
     rdfs:comment "Represents the primary key that is being used in the original data source" ;
-    concept:key "legacyId" ;
-    concept:type xsd:string ;
-    concept:raw raw:legacyId ;
-    concept:raw raw:referenceId ;
+    data-element:key "legacyId" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:legacyId ;
+    data-element:raw raw:referenceId ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-change-reason>
-    a concept:DataElementConcept ;
-    concept:key "changeReason" ;
+    a data-element:DataElement ;
+    data-element:key "changeReason" ;
     rdfs:label "Change Reason" ;
     rdfs:comment "Reason for change" ;
-    concept:type xsd:string ;
+    data-element:type xsd:string ;
 .
 
 <concept-created-at>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Created At" ;
-    concept:key "createdAt" ;
-    concept:type xsd:dateTime ;
-    concept:raw raw:entryCreatedAt ;
-    concept:predicate prov:atTime ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:key "createdAt" ;
+    data-element:type xsd:dateTime ;
+    data-element:raw raw:entryCreatedAt ;
+    data-element:predicate prov:atTime ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-last-updated-at>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Last Updated At" ;
-    concept:key "lastUpdatedAt" ;
-    concept:type xsd:dateTime ;
-    concept:raw raw:entryCreatedAt ;
-    concept:predicate prov:atTime ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:key "lastUpdatedAt" ;
+    data-element:type xsd:dateTime ;
+    data-element:raw raw:entryCreatedAt ;
+    data-element:predicate prov:atTime ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-last-updated-by>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Last Updated By" ;
-    concept:key "lastUpdatedBy" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:entryCreatedBy ;
+    data-element:key "lastUpdatedBy" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:entryCreatedBy ;
     skos:editorialNote "the initiator of the last non-deleted workflow instance" ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-last-updated-by-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Last Updated By label" ;
-    concept:key "lastUpdatedByLabel" ;
-    concept:type xsd:string ;
+    data-element:key "lastUpdatedByLabel" ;
+    data-element:type xsd:string ;
     rdfs:comment "name of the last person to effect a change on the entity" ;
-    concept:usedInUseCase <use-case-audit> ; .
+    data-element:usedInUseCase <use-case-audit> ; .
 
 <concept-created-by>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Created By" ;
-    concept:key "createdBy" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:entryCreatedBy ;
+    data-element:key "createdBy" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:entryCreatedBy ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-audit> ; .
+    data-element:usedInUseCase <use-case-audit> ; .
 
 <concept-created-by-output>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Created By" ;
     rdfs:comment "Created By As an output, because of an rdf4j limitation" ;
-    concept:key "createdBy_" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:entryCreatedBy ;
+    data-element:key "createdBy_" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:entryCreatedBy ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-audit> ; .
+    data-element:usedInUseCase <use-case-audit> ; .
 
 <concept-created-by-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Created By Label" ;
     rdfs:comment "Label of the creator" ;
-    concept:key "createdByLabel" ;
-    concept:type xsd:string ;
+    data-element:key "createdByLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ; .
+    data-element:usedInUseCase <use-case-legal-entity-details> ; .
 
 <concept-registration-authority>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Registration Authority" ;
-    concept:key "registrationAuthority" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "registrationAuthority" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-registration-authority-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Registration Authority" ;
-    concept:key "registrationAuthorityLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "registrationAuthorityLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register" ;
-    concept:key "commercialRegister" ;
-    concept:predicate gleif-base:isRegisteredIn ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "commercialRegister" ;
+    data-element:predicate gleif-base:isRegisteredIn ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register-country>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Country" ;
-    concept:key "commercialRegisterCountry" ;
-    concept:predicate gleif-base:hasCoverageArea ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "commercialRegisterCountry" ;
+    data-element:predicate gleif-base:hasCoverageArea ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register-region>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Region" ;
-    concept:key "commercialRegisterRegion" ;
-    concept:predicate gleif-base:hasCoverageArea ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "commercialRegisterRegion" ;
+    data-element:predicate gleif-base:hasCoverageArea ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Label" ;
-    concept:key "commercialRegisterLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "commercialRegisterLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Search Text" ;
     rdfs:comment "Searches the commercial register, registration authority, region and country" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-business-registration> ; .
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-business-registration> ; .
 
 <concept-commercial-register-date-of-entry>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Date of Entry" ;
-    concept:key "commercialRegisterDateOfEntry" ;
-    concept:predicate gleif-base:hasInitialRegistrationDate ;
-    concept:type xsd:dateTime ;
+    data-element:key "commercialRegisterDateOfEntry" ;
+    data-element:predicate gleif-base:hasInitialRegistrationDate ;
+    data-element:type xsd:dateTime ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-commercial-register> ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-commercial-register-date-of-dissolution>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Date of Dissolution" ;
-    concept:key "dissolutionDate" ;
-    concept:type xsd:dateTime ;
-    concept:predicate event:hasDateTime ;
-    concept:raw raw:dateOfDissolution ;
-    concept:usedInUseCase <use-case-commercial-register> ;
-    concept:usedInUseCase <use-case-legal-entity-dissolution> ;
+    data-element:key "dissolutionDate" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate event:hasDateTime ;
+    data-element:raw raw:dateOfDissolution ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-legal-entity-dissolution> ;
 .
 
 <concept-dissolution>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Dissolution" ;
-    concept:key "dissolution" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass event:Dissolution ;
-    concept:usedInUseCase <use-case-commercial-register> ;
-    concept:usedInUseCase <use-case-legal-entity-dissolution> ;
+    data-element:key "dissolution" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass event:Dissolution ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-legal-entity-dissolution> ;
 .
 
 <concept-commercial-register-in-liquidation-since>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register In Liquidation Since" ;
-    concept:key "liquidationDate" ;
-    concept:type xsd:dateTime ;
-    concept:predicate event:hasDateTime ;
-    concept:raw raw:inLiquidationSince ;
-    concept:usedInUseCase <use-case-commercial-register> ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:key "liquidationDate" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate event:hasDateTime ;
+    data-element:raw raw:inLiquidationSince ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-liquidation>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Liquidation" ;
-    concept:key "liquidation" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass event:Liquidation ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:key "liquidation" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass event:Liquidation ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-liquidated-legal-entity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Liquidated Legal Entity" ;
-    concept:key "liquidatedLegalEntity" ;
-    concept:type xsd:anyURI ;
-    concept:predicate event:hasPrimaryEntity ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:key "liquidatedLegalEntity" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate event:hasPrimaryEntity ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-liquidator>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Liquidator" ;
-    concept:key "liquidator" ;
-    concept:predicate fin-reg:hasLiquidator ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:key "liquidator" ;
+    data-element:predicate fin-reg:hasLiquidator ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-liquidator-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Liquidator Label" ;
-    concept:key "liquidatorLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:key "liquidatorLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-liquidators>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Liquidators" ;
-    concept:key "liquidators" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:liquidators ;
+    data-element:key "liquidators" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:liquidators ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-liquidation> ;
+    data-element:usedInUseCase <use-case-legal-entity-liquidation> ;
 .
 
 <concept-class>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Class" ;
     rdfs:comment "an IRI for a class" ;
-    concept:key "class" ;
-    concept:type xsd:anyURI ;
+    data-element:key "class" ;
+    data-element:type xsd:anyURI ;
 .
 
 <concept-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "IRI" ;
     rdfs:comment "An IRI" ;
-    concept:key "iri" ;
-    concept:type xsd:anyURI ;
+    data-element:key "iri" ;
+    data-element:type xsd:anyURI ;
 .
 
 <concept-iri-or-bnode>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "IRI Or Bnode" ;
     rdfs:comment "An IRI or bnode, as a string" ;
-    concept:key "iri" ;
-    concept:type xsd:string ;
+    data-element:key "iri" ;
+    data-element:type xsd:string ;
 .
 
 <concept-base-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Base IRI" ;
     rdfs:comment "An EKG environment's deployment base IRI" ;
-    concept:key "baseIri" ;
-    concept:type xsd:anyURI ;
+    data-element:key "baseIri" ;
+    data-element:type xsd:anyURI ;
 .
 
 <concept-deprecated-from>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Deprecated From" ;
     rdfs:comment "DateTime from which to deprecate, inclusive" ;
-    concept:key "deprecatedFrom" ;
-    concept:type xsd:dateTime ;
+    data-element:key "deprecatedFrom" ;
+    data-element:type xsd:dateTime ;
 .
 
 <concept-graph>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph" ;
-    concept:key "graph" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graph" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-default>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable default" ;
-    concept:key "graphMutableDefault" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableDefault" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-mutable-audit>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable Audit" ;
-    concept:key "graphMutableAudit" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableAudit" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-mutable-migration>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable Migration" ;
-    concept:key "graphMutableMigration" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableMigration" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-mutable-sessions>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable Sessions" ;
-    concept:key "graphMutableSessions" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableSessions" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-mutable-metadata>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable Metadata" ;
-    concept:key "graphMutableMetadata" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableMetadata" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-mutable-document>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Mutable Document" ;
-    concept:key "graphMutableDocument" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphMutableDocument" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-immutable-ldap>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Immutable LDAP" ;
-    concept:key "graphImmutableLdap" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphImmutableLdap" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-graph-immutable-org-vcs>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Graph Immutable ORG VCS" ;
-    concept:key "graphImmutableOrgVcs" ;
-    concept:type xsd:anyURI ;
+    data-element:key "graphImmutableOrgVcs" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-data-migration>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Data Migration" ;
-    concept:key "dataMigration" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass data-mig:DataMigration ;
+    data-element:key "dataMigration" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass data-mig:DataMigration ;
 .
 
 <concept-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Label" ;
     rdfs:comment "IRI's label" ;
-    concept:key "label" ;
-    concept:type xsd:string ;
-    concept:rdfsClass rdfs:label ;
+    data-element:key "label" ;
+    data-element:type xsd:string ;
+    data-element:rdfsClass rdfs:label ;
 .
 
 <concept-literal-value>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Literal Value" ;
     rdfs:comment """to send rdf string encoded literal values. AKA typed Literals e.g. "\"P1Y\""^^xsd:duration" """ ;
-    concept:key "literalValue" ;
-    concept:type xsd:string ;
-    concept:predicate enum:hasValue ;
+    data-element:key "literalValue" ;
+    data-element:type xsd:string ;
+    data-element:predicate enum:hasValue ;
 .
 
 <concept-lei>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "LEI" ;
-    concept:key "legalEntityIdentifier" ;
-    concept:type xsd:string ;
-    concept:predicate gleif-base:hasTag ;
-    concept:usedInUseCase <use-case-identity> ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:key "legalEntityIdentifier" ;
+    data-element:type xsd:string ;
+    data-element:predicate gleif-base:hasTag ;
+    data-element:usedInUseCase <use-case-identity> ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-legal-entity-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity IRI" ;
-    concept:key "legalEntityIri" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:LegalEntity ;
-    concept:usedInUseCase <use-case-legal-entities> ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "legalEntityIri" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:LegalEntity ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 
 <concept-latest-activity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Latest Activity" ;
-    concept:key "latestActivity" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entities> ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "latestActivity" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-ownership-relationship>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Ownership Relationship" ;
-    concept:key "ownershipRelationship" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:Ownership ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "ownershipRelationship" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:Ownership ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-owner-legal-entity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Owne Legal Entity" ;
-    concept:key "ownerLegalEntity" ;
-    concept:type xsd:anyURI ;
-    concept:predicate legal-entity:owner ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "ownerLegalEntity" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate legal-entity:owner ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-owned-legal-entity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Owned Legal Entity" ;
-    concept:key "ownedLegalEntity" ;
-    concept:type xsd:anyURI ;
-    concept:predicate legal-entity:owned ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "ownedLegalEntity" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate legal-entity:owned ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-owned-legal-entity-percentage>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Owned Legal Entity Percentage" ;
     rdfs:comment "Percentage ownership of a legal entity" ;
-    concept:key "percentageOwned" ;
-    concept:predicate legal-entity:hasPercentageOwned ;
-    concept:type xsd:decimal ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "percentageOwned" ;
+    data-element:predicate legal-entity:hasPercentageOwned ;
+    data-element:type xsd:decimal ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-session-id>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Session ID" ;
-    concept:key "sessionId" ;
-    concept:type xsd:anyURI ;
+    data-element:key "sessionId" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
 .
 
 <concept-legal-entity-isInternalLegalEntity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity is Internal Legal Entity " ;
-    concept:predicate legal-entity:isInternalLegalEntity ;
-    concept:key "isInternalLegalEntity" ;
-    concept:type xsd:boolean ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:predicate legal-entity:isInternalLegalEntity ;
+    data-element:key "isInternalLegalEntity" ;
+    data-element:type xsd:boolean ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-person-legal-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Person Legal Name" ;
-    concept:predicate ident:hasName ;
-    concept:key "legalName" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:predicate ident:hasName ;
+    data-element:key "legalName" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-person-legal-name-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Person Legal Name IRI" ;
-    concept:predicate legal-entity:hasLegalName ;
-    concept:key "legalNameIri" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:predicate legal-entity:hasLegalName ;
+    data-element:key "legalNameIri" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-entity-business-purpose>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity Business Purpose" ;
-    concept:key "businessPurpose" ;
-    concept:predicate legal-entity:hasBusinessPurpose ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "businessPurpose" ;
+    data-element:predicate legal-entity:hasBusinessPurpose ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-entity-status>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity Status" ;
     rdfs:comment "The operational and/or legal registration status of the entity (may be ACTIVE or INACTIVE)" ;
-    concept:key "legalEntityStatus" ;
-    concept:predicate legal-entity:hasEntityStatus ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:companyStatus ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "legalEntityStatus" ;
+    data-element:predicate legal-entity:hasEntityStatus ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:companyStatus ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-entity-status-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity Status Label" ;
-    concept:key "legalEntityStatusLabel" ;
-    concept:type xsd:string ;
+    data-element:key "legalEntityStatusLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-company-owner>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Company Owner" ;
-    concept:key "companyOwner" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:CompanyOwner ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "companyOwner" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:CompanyOwner ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-company-owner-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Company Owner Label" ;
-    concept:key "companyOwnerLabel" ;
-    concept:type xsd:string ;
+    data-element:key "companyOwnerLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-assignment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Assigment" ;
-    concept:key "assignment" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass wfi:Assignment ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "assignment" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass wfi:Assignment ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-natural-person>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Natural Person" ;
-    concept:key "naturalPerson" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:NaturalPerson ;
+    data-element:key "naturalPerson" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:NaturalPerson ;
 .
 
 <concept-legal-person>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Person" ;
-    concept:key "legalPerson" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:LegalPerson ;
+    data-element:key "legalPerson" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:LegalPerson ;
 .
 
 <concept-legal-person-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Person label" ;
-    concept:key "legalPersonLabel" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
+    data-element:key "legalPersonLabel" ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
 .
 
 <concept-rdf-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Type" ;
-    concept:key "conceptType" ;
-    concept:type xsd:anyURI ;
-    concept:predicate rdf:type ;
+    data-element:key "conceptType" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate rdf:type ;
 .
 
 <concept-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Type" ;
-    concept:key "conceptType" ;
-    concept:type xsd:anyURI ;
-    concept:predicate concept:type ;
+    data-element:key "conceptType" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate data-element:type ;
 .
 
 <concept-concept>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Concept" ;
-    concept:key "concept" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass concept:DataElementConcept ;
+    data-element:key "concept" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass data-element:DataElement ;
 .
 
 <concept-class-concept>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Class Concept" ;
-    concept:key "classConcept" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass concept:DataElementConcept ;
+    data-element:key "classConcept" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass data-element:DataElement ;
 .
 
 <concept-property-concept>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Property Concept" ;
-    concept:key "propertyConcept" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass concept:DataElementConcept ;
+    data-element:key "propertyConcept" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass data-element:DataElement ;
 .
 
 <concept-concept-key>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Concept key" ;
-    concept:key "conceptKey" ;
-    concept:type xsd:string ;
-    concept:predicate concept:key ;
+    data-element:key "conceptKey" ;
+    data-element:type xsd:string ;
+    data-element:predicate data-element:key ;
 .
 
 <concept-concept-predicate>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Concept Predicate" ;
-    concept:key "conceptPredicate" ;
-    concept:type xsd:anyURI ;
-    concept:predicate concept:predicate ;
+    data-element:key "conceptPredicate" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate data-element:predicate ;
 .
 
 <concept-concept-rdfs-class>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Concept RDFs Class" ;
-    concept:key "conceptRdfsClass" ;
-    concept:type xsd:anyURI ;
-    concept:predicate concept:rdfsClass ;
+    data-element:key "conceptRdfsClass" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate data-element:rdfsClass ;
 .
 
 <concept-concept-value>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Concept Value" ;
-    concept:key "conceptValue" ;
-    concept:type xsd:string ;
+    data-element:key "conceptValue" ;
+    data-element:type xsd:string ;
 .
 
 <concept-contact-person-legal>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Legal" ;
-    concept:key "contactPersonLegal" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:LegalContact ;
-    concept:usedInUseCase <use-case-contacts> ;
+    data-element:key "contactPersonLegal" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:LegalContact ;
+    data-element:usedInUseCase <use-case-contacts> ;
 .
 
 <concept-contact-person-legal-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Legal Label" ;
-    concept:key "contactPersonLegalLabel" ;
-    concept:type xsd:string ;
+    data-element:key "contactPersonLegalLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-contact-person-tax>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Tax" ;
-    concept:key "contactPersonTax" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:TaxContact ;
-    concept:usedInUseCase <use-case-contacts> ;
+    data-element:key "contactPersonTax" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:TaxContact ;
+    data-element:usedInUseCase <use-case-contacts> ;
 .
 
 <concept-contact-person-tax-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Tax Label" ;
-    concept:key "contactPersonTaxLabel" ;
-    concept:type xsd:string ;
+    data-element:key "contactPersonTaxLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-compliance-officer>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Compliance Officer" ;
-    concept:key "complianceOfficer" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:ComplianceOfficer ;
+    data-element:key "complianceOfficer" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:ComplianceOfficer ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-contacts> ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-contacts> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-compliance-officer-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Compliance Officer Label" ;
-    concept:key "complianceOfficerLabel" ;
-    concept:type xsd:string ;
+    data-element:key "complianceOfficerLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-contact-person-internal-audit>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Internal Audit" ;
-    concept:key "contactPersonInternalAudit" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:InternalAuditContact ;
+    data-element:key "contactPersonInternalAudit" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:InternalAuditContact ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-contacts> ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:usedInUseCase <use-case-contacts> ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-contact-person-internal-audit-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Internal Audit Label" ;
-    concept:key "contactPersonInternalAuditLabel" ;
-    concept:type xsd:string ;
+    data-element:key "contactPersonInternalAuditLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-external-auditor>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "External Auditor" ;
-    concept:key "externalAuditor" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:externalAuditor ;
+    data-element:key "externalAuditor" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:externalAuditor ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-external-auditor-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "External Auditor Name" ;
-    concept:key "externalAuditorName" ;
-    concept:type xsd:string ;
-    concept:raw raw:externalAuditor ;
+    data-element:key "externalAuditorName" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:externalAuditor ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-auditor-relationship-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Auditor Relationship IRI" ;
-    concept:key "auditorRelationshipIri" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass fin-reg:ExternalAuditingRelationship ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:key "auditorRelationshipIri" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass fin-reg:ExternalAuditingRelationship ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-auditor-relationship-started-at>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Auditor Relationship Started At" ;
-    concept:predicate temporality:hasStartDate ;
-    concept:key "auditorRelationshipStartedAt" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:predicate temporality:hasStartDate ;
+    data-element:key "auditorRelationshipStartedAt" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-auditor-relationship-ended-at>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Auditor Relationship Ended At" ;
-    concept:predicate temporality:hasEndDate ;
-    concept:key "auditorRelationshipEndedAt" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:predicate temporality:hasEndDate ;
+    data-element:key "auditorRelationshipEndedAt" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-contact-person-accounting>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Accounting" ;
-    concept:key "contactPersonAccounting" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:AccountingContact ;
+    data-element:key "contactPersonAccounting" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:AccountingContact ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-contacts> ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:usedInUseCase <use-case-contacts> ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-contact-person-accounting-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Accounting Label" ;
-    concept:key "contactPersonAccountingLabel" ;
-    concept:type xsd:string ;
+    data-element:key "contactPersonAccountingLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-signatory>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Signatory" ;
-    concept:key "signatory" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass employment:Appointment ;
-    concept:usedInUseCase <use-case-signatories> ;
+    data-element:key "signatory" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass employment:Appointment ;
+    data-element:usedInUseCase <use-case-signatories> ;
 .
 
 <concept-signatories-list>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Signatories List" ;
     rdfs:comment "Comma separated list of signatories" ;
-    concept:key "signatoriesList" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-signatories> ;
+    data-element:key "signatoriesList" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-signatories> ;
 .
 
 <concept-signatory-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Signatory Comment" ;
-    concept:key "signatoryComment" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass document:SignatoryComment ;
-    concept:usedInUseCase <use-case-signatories> ;
+    data-element:key "signatoryComment" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass document:SignatoryComment ;
+    data-element:usedInUseCase <use-case-signatories> ;
 .
 
 <concept-signatory-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Signatory Text" ;
-    concept:key "signatoryText" ;
-    concept:type xsd:string ;
-    concept:rdfsClass document:hasText ;
-    concept:usedInUseCase <use-case-signatories> ;
+    data-element:key "signatoryText" ;
+    data-element:type xsd:string ;
+    data-element:rdfsClass document:hasText ;
+    data-element:usedInUseCase <use-case-signatories> ;
 .
 
 <concept-subject-to-anti-money-laundering-legislation>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subject To Anti Money Laundering Legislation" ;
-    concept:key "subjectToAntiMoneyLaunderingLegislation" ;
-    concept:type xsd:boolean ;
-    concept:raw raw:subjectToAntiMoneyLaunderingLegislation ;
-    concept:predicate legal-entity:isSubjectToAML ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "subjectToAntiMoneyLaunderingLegislation" ;
+    data-element:type xsd:boolean ;
+    data-element:raw raw:subjectToAntiMoneyLaunderingLegislation ;
+    data-element:predicate legal-entity:isSubjectToAML ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-subject-to-special-regulation-fatca-dodd-frank>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subject To Special Regulation FATCA DODD Frank" ;
-    concept:key "subjectToSpecialRegulationFatcaDoddFrank" ;
-    concept:type xsd:boolean ;
-    concept:raw raw:subjectToSpecialRegulationFatcaDoddFrank ;
+    data-element:key "subjectToSpecialRegulationFatcaDoddFrank" ;
+    data-element:type xsd:boolean ;
+    data-element:raw raw:subjectToSpecialRegulationFatcaDoddFrank ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-accounting-standard>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Accounting Standard" ;
-    concept:key "accountingStandard" ;
-    concept:type xsd:anyURI ;
-    concept:predicate fin-reg:hasAccountingStandard ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:key "accountingStandard" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate fin-reg:hasAccountingStandard ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-accounting-standard-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Accounting Standart Label" ;
-    concept:key "accountingStandardLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:key "accountingStandardLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-accounting-location>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Accounting Location" ;
-    concept:key "accountingLocation" ;
-    concept:type xsd:anyURI ;
+    data-element:key "accountingLocation" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-fiscal-year-month>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fiscal Year Month" ;
-    concept:key "fiscalYearMonth" ;
-    concept:type xsd:integer ;
-    concept:raw raw:fiscalYearDay ;
-    concept:predicate legal-entity:hasFiscalYearEndMonth ;
+    data-element:key "fiscalYearMonth" ;
+    data-element:type xsd:integer ;
+    data-element:raw raw:fiscalYearDay ;
+    data-element:predicate legal-entity:hasFiscalYearEndMonth ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-fiscal-year-day>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fiscal Year Day" ;
-    concept:key "fiscalYearDay" ;
-    concept:type xsd:integer ;
-    concept:raw raw:fiscalYearDay ;
-    concept:predicate legal-entity:hasFiscalYearEndDay ;
+    data-element:key "fiscalYearDay" ;
+    data-element:type xsd:integer ;
+    data-element:raw raw:fiscalYearDay ;
+    data-element:predicate legal-entity:hasFiscalYearEndDay ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-subsidiaries-shares>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subsidiaries Shares" ;
     rdfs:comment "Subsidiaries, Investments (% of share capital)" ;
-    concept:key "subsidiariesShares" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:subsidiariesInvestmentsOfShareCapital ;
+    data-element:key "subsidiariesShares" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:subsidiariesInvestmentsOfShareCapital ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-subsidiaries-shares-list>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subsidiaries Shares List" ;
-    concept:key "subsidiariesSharesList" ;
-    concept:type xsd:string ;
-    concept:raw raw:subsidiariesInvestmentsOfShareCapital ;
+    data-element:key "subsidiariesSharesList" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:subsidiariesInvestmentsOfShareCapital ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-is-consolidated>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Is Consolidated" ;
-    concept:key "isConsolidated" ;
-    concept:predicate legal-entity:isConsolidated ;
-    concept:type xsd:boolean ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:key "isConsolidated" ;
+    data-element:predicate legal-entity:isConsolidated ;
+    data-element:type xsd:boolean ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-is-regulated>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Is Regulated" ;
-    concept:key "isRegulated" ;
-    concept:type xsd:boolean ;
-    concept:raw raw:regulated ;
+    data-element:key "isRegulated" ;
+    data-element:type xsd:boolean ;
+    data-element:raw raw:regulated ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-supervision-authorities>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Supervision Authorities" ;
-    concept:key "supervisionAuthorities" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:supervisionAuthorities ;
+    data-element:key "supervisionAuthorities" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:supervisionAuthorities ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-supervision-authorities-list>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Supervision Authorities List" ;
     rdfs:comment "List of Supervision Authorities" ;
-    concept:key "supervisionAuthoritiesList" ;
-    concept:type xsd:string ;
-    concept:raw raw:supervisionAuthorities ;
+    data-element:key "supervisionAuthoritiesList" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:supervisionAuthorities ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-supervision-authority>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Supervision Authority" ;
-    concept:key "supervisionAuthority" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass fin-reg:SupervisionAuthority ;
+    data-element:key "supervisionAuthority" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass fin-reg:SupervisionAuthority ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-controller>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Controller" ;
-    concept:key "controller" ;
-    concept:type xsd:anyURI ;
-    concept:predicate document:hasController ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "controller" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate document:hasController ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-supervision-authority-relationship>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Supervision Authority Relationship" ;
-    concept:key "supervisionAuthorityRelationship" ;
-    concept:type xsd:anyURI ;
+    data-element:key "supervisionAuthorityRelationship" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-type-of-license>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Type Of License" ;
-    concept:key "typeOfLicense" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:typeOfLicense ;
-    concept:rawStripPrefix "Type of License/" ;
+    data-element:key "typeOfLicense" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:typeOfLicense ;
+    data-element:rawStripPrefix "Type of License/" ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-type-of-license-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Type Of License Label" ;
-    concept:key "typeOfLicenseLabel" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "typeOfLicenseLabel" ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-license>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "License" ;
-    concept:key "license" ;
-    concept:type xsd:anyURI ;
-    concept:predicate fin-reg:hasLicense ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "license" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate fin-reg:hasLicense ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-license-issue-date>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "License Issue Date" ;
-    concept:key "licenseIssueDate" ;
-    concept:type xsd:dateTime ;
-    concept:predicate document:hasIssueDate ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "licenseIssueDate" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate document:hasIssueDate ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-formal-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Formal Comment" ;
-    concept:key "formalComment" ;
-    concept:rdfsClass document:FormalComment ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "formalComment" ;
+    data-element:rdfsClass document:FormalComment ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-comment-on-main-data>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Comment On Main Data" ;
-    concept:key "commentOnMainData" ;
-    concept:predicate document:hasText ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "commentOnMainData" ;
+    data-element:predicate document:hasText ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Comment" ;
-    concept:key "comment" ;
-    concept:predicate rdfs:comment ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "comment" ;
+    data-element:predicate rdfs:comment ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-accounting-standard-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Accounting Standard Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-accounting> ;
+    data-element:usedInUseCase <use-case-accounting> ;
 .
 
 <concept-audit-monitoring-method-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Audit Monitoring Method Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-audit-monitoring-method>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Audit Monitoring Method" ;
-    concept:key "auditMonitoringMethod" ;
-    concept:predicate legal-entity:hasMonitoringMethod ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:key "auditMonitoringMethod" ;
+    data-element:predicate legal-entity:hasMonitoringMethod ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-audit-monitoring-method-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Audit Monitoring Method Label" ;
-    concept:key "auditMonitoringMethodLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:key "auditMonitoringMethodLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-currency-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Currency Search Text" ;
     rdfs:comment "Generic concept for any search text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-country-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "Generic concept for any search text" ;
-    concept:usedInUseCase <use-case-legal-entity-management> ;
+    data-element:usedInUseCase <use-case-legal-entity-management> ;
 .
 
 <concept-legal-form-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Form Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "Generic concept for any search text" ;
-    concept:usedInUseCase <use-case-legal-entity-management> ;
+    data-element:usedInUseCase <use-case-legal-entity-management> ;
 .
 
 <concept-legal-entity-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal entity Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "Generic concept for any search text" ;
-    concept:usedInUseCase <use-case-legal-entity-management> ;
+    data-element:usedInUseCase <use-case-legal-entity-management> ;
 .
 
 <concept-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "Generic concept for any search text" ;
-    concept:usedInUseCase <use-case-legal-entity-management> ;
+    data-element:usedInUseCase <use-case-legal-entity-management> ;
 .
 
 <concept-legal-entity-abbreviations>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Entity Abbreviations" ;
-    concept:key "legalEntityAbbreviations" ;
-    concept:type xsd:string ;
+    data-element:key "legalEntityAbbreviations" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-location-of-files>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files" ;
-    concept:key "locationOfFiles" ;
-    concept:predicate legal-entity:hasStorageLocation ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass document:StorageLocation ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFiles" ;
+    data-element:predicate legal-entity:hasStorageLocation ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass document:StorageLocation ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Comment" ;
-    concept:key "locationOfFilesComment" ;
-    concept:predicate rdfs:comment ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFilesComment" ;
+    data-element:predicate rdfs:comment ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-city>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files City" ;
-    concept:key "locationOfFilesCity" ;
-    concept:predicate document:hasStorageCity ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFilesCity" ;
+    data-element:predicate document:hasStorageCity ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-city-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files City Label" ;
-    concept:key "locationOfFilesCityLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "locationOfFilesCityLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 
 <concept-location-of-files-organization>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Organization" ;
-    concept:key "locationOfFilesOrganization" ;
-    concept:predicate document:hasStorageOrganization ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFilesOrganization" ;
+    data-element:predicate document:hasStorageOrganization ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-organizational-unit>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Organizational Unit" ;
-    concept:key "locationOfFilesOrganizationalUnit" ;
-    concept:predicate organization:hasSubUnits ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFilesOrganizationalUnit" ;
+    data-element:predicate organization:hasSubUnits ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-organizational-unit-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Organizational Unit Label" ;
-    concept:key "locationOfFilesOrganizationalUnitLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "locationOfFilesOrganizationalUnitLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-location-of-files-legal-entity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Legal Entity" ;
-    concept:key "locationOfFilesLegalEntity" ;
-    concept:rdfsClass legal-entity:LegalEntity ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "locationOfFilesLegalEntity" ;
+    data-element:rdfsClass legal-entity:LegalEntity ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-location-of-files-legal-entity-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Location Of Files Legal Entity Name" ;
-    concept:key "locationOfFilesLegalEntityName" ;
-    concept:predicate ident:hasName ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "locationOfFilesLegalEntityName" ;
+    data-element:predicate ident:hasName ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-commercial-register-certificate-of-registration>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Certification Of Registration" ;
-    concept:key "commercialRegisterCertificateOfRegistration" ;
-    concept:type xsd:anyURI ;
+    data-element:key "commercialRegisterCertificateOfRegistration" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-commercial-register> ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-commercial-register-certificate-of-registration-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Certification Of Registration Label" ;
-    concept:key "commercialRegisterCertificateOfRegistrationLabel" ;
-    concept:type xsd:string ;
+    data-element:key "commercialRegisterCertificateOfRegistrationLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-bylaws-articles-of-association>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Bylaws Articles Of Association" ;
-    concept:key "bylawsArticlesOfAssociation" ;
-    concept:type xsd:anyURI ;
+    data-element:key "bylawsArticlesOfAssociation" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-documentation-of-business-case>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Documentation Of Business Case" ;
-    concept:key "documentationOfBusinessCase" ;
-    concept:type xsd:anyURI ;
+    data-element:key "documentationOfBusinessCase" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-other-documents>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Other Documents" ;
-    concept:key "otherDocuments" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:otherDocuments ;
+    data-element:key "otherDocuments" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:otherDocuments ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ; .
+    data-element:usedInUseCase <use-case-legal-entity-documents> ; .
 
 <concept-prov-activity>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Prov Activity" ;
-    concept:key "activityId" ;
-    concept:type xsd:anyURI ;
+    data-element:key "activityId" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-audit> ;
+    data-element:usedInUseCase <use-case-audit> ;
 .
 
 <concept-started-at-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Started At Time" ;
-    concept:predicate prov:startedAtTime ;
-    concept:key "startedAtTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-audit>, <use-case-workflow> ;
+    data-element:predicate prov:startedAtTime ;
+    data-element:key "startedAtTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-audit>, <use-case-workflow> ;
 .
 
 <concept-ended-at-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Ended At Time" ;
-    concept:predicate prov:endedAtTime ;
-    concept:key "endedAtTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-audit>, <use-case-workflow> ;
+    data-element:predicate prov:endedAtTime ;
+    data-element:key "endedAtTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-audit>, <use-case-workflow> ;
 .
 
 <concept-country-of-formation>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country Of Formation" ;
-    concept:key "countryOfFormation" ;
-    concept:predicate legal-entity:hasDomicile ;
-    concept:type xsd:anyURI ;
+    data-element:key "countryOfFormation" ;
+    data-element:predicate legal-entity:hasDomicile ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-country-of-domicile-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country Of Domicile Label" ;
-    concept:key "countryOfDomicileLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
+    data-element:key "countryOfDomicileLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-domicile>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Domicile" ;
-    concept:key "domicile" ;
-    concept:type xsd:anyURI ;
+    data-element:key "domicile" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-form>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Form" ;
-    concept:key "legalForm" ;
-    concept:predicate legal-entity:hasLegalForm ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:legalNature ;
+    data-element:key "legalForm" ;
+    data-element:predicate legal-entity:hasLegalForm ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:legalNature ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-form-tag>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Form Tag" ; #The tag is useful to differentiate between legal form labels that are not unique
-    concept:key "legalFormTag" ;
-    concept:type xsd:string ;
+    data-element:key "legalFormTag" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-form-code>
-    concept:key "ELFCode" ;
+    data-element:key "ELFCode" ;
     rdfs:label "Legal Form Code" ;
-    concept:type xsd:string ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-form-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Form Label" ;
-    concept:key "legalFormLabel" ;
-    concept:type xsd:string ;
+    data-element:key "legalFormLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legal-form-abbreviation-local-language>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Form Abbreviation Local Language" ;
-    concept:key "abbreviationLocalLanguage" ;
-    concept:predicate gleif-base:hasAbbreviationLocal ;
-    concept:type xsd:string ;
+    data-element:key "abbreviationLocalLanguage" ;
+    data-element:predicate gleif-base:hasAbbreviationLocal ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 
 <concept-coverage-area>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Coverage Area" ;
-    concept:key "coverageArea" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "coverageArea" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-coverage-area-label>
-    concept:key "coverageAreaLabel" ;
+    data-element:key "coverageAreaLabel" ;
     rdfs:label "Coverage Area Label" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-domicile-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Domicile Label" ;
-    concept:key "domicileLabel" ;
-    concept:type xsd:string ;
+    data-element:key "domicileLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-legacy-address>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy Address" ;
     rdfs:comment "Legacy Address as it appeared in the original source" ;
-    concept:key "legacyAddress" ;
-    concept:type xsd:string ;
+    data-element:key "legacyAddress" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-address> ;
+    data-element:usedInUseCase <use-case-address> ;
 .
 
 <concept-legacy-postal-code>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy Postal Code" ;
     rdfs:comment "Legacy Postal Code as it appeared in the original source" ;
-    concept:key "legacyPostalCode" ;
-    concept:type xsd:string ;
-    concept:raw raw:postalCode ;
+    data-element:key "legacyPostalCode" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:postalCode ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-address> ;
+    data-element:usedInUseCase <use-case-address> ;
 .
 
 <concept-physical-address>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Physical Address" ;
     rdfs:comment
         "The address where communications can be addressed, papers served or representatives located for any kind of organization or person" ;
-    concept:key "physicalAddress" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "physicalAddress" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-legal-address>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legal Address" ;
-    concept:key "legalAddress" ;
-    concept:type xsd:anyURI ;
-    concept:predicate legal-entity:hasLegalAddress ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "legalAddress" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate legal-entity:hasLegalAddress ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-address-line-1>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Address Line 1" ;
     rdfs:comment "The mandatory first address line element" ;
-    concept:key "addressLine1" ;
-    concept:type xsd:string ;
-    concept:predicate gleif-base:hasAddressLine1 ;
-    concept:raw raw:hasAddressLine1 ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "addressLine1" ;
+    data-element:type xsd:string ;
+    data-element:predicate gleif-base:hasAddressLine1 ;
+    data-element:raw raw:hasAddressLine1 ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-address-line-2>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Address Line 2" ;
     rdfs:comment "The second line of the one to three optional additional address line elements" ;
-    concept:key "addressLine2" ;
-    concept:type xsd:string ;
-    concept:raw raw:hasAddressLine2 ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "addressLine2" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:hasAddressLine2 ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-address-line-3>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Address Line 3" ;
     rdfs:comment "The third line of the one to three optional additional address line elements" ;
-    concept:key "addressLine3" ;
-    concept:type xsd:string ;
-    concept:raw raw:hasAddressLine3 ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "addressLine3" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:hasAddressLine3 ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-mail-routing>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Mail Routing" ;
-    concept:key "mailRouting" ;
-    concept:type xsd:string ;
-    concept:raw raw:hasMailRouting ;
+    data-element:key "mailRouting" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:hasMailRouting ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-postal-code>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Postal Code" ;
-    concept:key "postalCode" ;
-    concept:type xsd:string ;
-    concept:predicate gleif-base:hasPostalCode ;
-    concept:raw raw:hasPostalCode ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "postalCode" ;
+    data-element:type xsd:string ;
+    data-element:predicate gleif-base:hasPostalCode ;
+    data-element:raw raw:hasPostalCode ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-legacy-city>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy City" ;
     rdfs:comment "Legacy City as it appeared in the original source" ;
-    concept:key "legacyCity" ;
-    concept:type xsd:string ;
+    data-element:key "legacyCity" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-address> ;
+    data-element:usedInUseCase <use-case-address> ;
 .
 
 <concept-legacy-country>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy Country" ;
     rdfs:comment "Legacy Country as it appeared in the original source" ;
-    concept:key "legacyCountry" ;
-    concept:type xsd:anyURI ;
+    data-element:key "legacyCountry" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-address> ;
+    data-element:usedInUseCase <use-case-address> ;
 .
 
 <concept-legacy-company-status>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Legacy Company Status" ;
     rdfs:comment "Legacy Company Status as it appeared in the original source" ;
-    concept:key "legacyCompanyStatus" ;
-    concept:type xsd:anyURI ;
+    data-element:key "legacyCompanyStatus" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 
 <concept-commercial-register-entry>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Entry" ;
-    concept:key "commercialRegisterEntry" ;
-    concept:predicate gleif-base:hasTag ;
-    concept:type xsd:anyURI ;
+    data-element:key "commercialRegisterEntry" ;
+    data-element:predicate gleif-base:hasTag ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
 .
 
 <concept-lei-register-entry>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "LEI Register Entry" ;
     rdfs:comment
         "An identifier associated with an entry in a registry, i.e., one that provides an index to the registry for the recorded item." ;
-    concept:key "leiRegistryEntry" ;
-    concept:rdfsClass gleif-base:RegistryIdentifier ;
-    concept:type xsd:anyURI ;
+    data-element:key "leiRegistryEntry" ;
+    data-element:rdfsClass gleif-base:RegistryIdentifier ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
 .
 
 <concept-commercial-register-number>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Commercial Register Number" ;
-    concept:key "commercialRegisterNumber" ;
-    concept:predicate gleif-base:hasTag ;
-    concept:type xsd:string ;
+    data-element:key "commercialRegisterNumber" ;
+    data-element:predicate gleif-base:hasTag ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-commercial-register> ;
+    data-element:usedInUseCase <use-case-commercial-register> ;
 .
 
 <concept-region>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Region" ;
-    concept:key "region" ;
-    concept:type xsd:anyURI ;
+    data-element:key "region" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-region-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Region Label" ;
-    concept:key "regionLabel" ;
-    concept:type xsd:string ;
+    data-element:key "regionLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-country-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "Country search includes English name and local name" ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-sub-region>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Sub Region" ;
-    concept:key "subRegion" ;
-    concept:type xsd:anyURI ;
+    data-element:key "subRegion" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-sub-region-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Sub Region Label" ;
-    concept:key "subRegionLabel" ;
-    concept:type xsd:string ;
+    data-element:key "subRegionLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-functional-currency>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Functional Currency" ;
-    concept:key "functionalCurrency" ;
-    concept:predicate legal-entity:hasFunctionalCurrency ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:functionalCurrency ;
+    data-element:key "functionalCurrency" ;
+    data-element:predicate legal-entity:hasFunctionalCurrency ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:functionalCurrency ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-functional-currency-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Functional Currency Label" ;
-    concept:key "functionalCurrencyLabel" ;
-    concept:type xsd:string ;
+    data-element:key "functionalCurrencyLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-currency>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Currency" ;
-    concept:key "currency" ;
-    concept:type xsd:anyURI ;
+    data-element:key "currency" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-capital-raise>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Capital Raise" ;
-    concept:key "capitalRaise" ;
-    concept:type xsd:anyURI ;
-    concept:predicate legal-entity:hasCapitalRaised ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "capitalRaise" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate legal-entity:hasCapitalRaised ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-capital-raise-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Capital Raise IRI" ;
-    concept:key "capitalRaiseIri" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "capitalRaiseIri" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-capital-raise-currency>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Capital Raise Currency" ;
-    concept:key "capitalRaiseCurrency" ;
-    concept:type xsd:anyURI ;
-    concept:predicate event:hasCurrency ;
-    concept:raw raw:shareCapitalCurrency ;
+    data-element:key "capitalRaiseCurrency" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate event:hasCurrency ;
+    data-element:raw raw:shareCapitalCurrency ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-share-issue>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Share Issue" ;
-    concept:key "shareIssue" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:key "shareIssue" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-share-issue-denomination-currency>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Share Issue Denomination Currency" ;
-    concept:key "shareIssueDenominationCurrency" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:key "shareIssueDenominationCurrency" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-share-issue-denomination-currency-code>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Share Issue Denomination Currency Code" ;
-    concept:key "shareIssueDenominationCurrencyCode" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "shareIssueDenominationCurrencyCode" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-capital-raise-paid-in-amount>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Capital Raise Paid In Amount" ;
-    concept:key "capitalRaisePaidInAmount" ;
-    concept:predicate event:hasValue ;
-    concept:type xsd:decimal ;
+    data-element:key "capitalRaisePaidInAmount" ;
+    data-element:predicate event:hasValue ;
+    data-element:type xsd:decimal ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-parent-companies>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Parent Companies" ;
-    concept:key "parentCompanies" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:parentCompanies ;
+    data-element:key "parentCompanies" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:parentCompanies ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-share-and-ownership> ;
+    data-element:usedInUseCase <use-case-share-and-ownership> ;
 .
 
 <concept-parent-companies-list>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Parent Companies List" ;
     rdfs:comment "Comma separated list of parent companies and percentage ownership" ;
-    concept:key "parentCompaniesList" ;
-    concept:type xsd:string ;
-    concept:raw raw:parentCompanies ;
+    data-element:key "parentCompaniesList" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:parentCompanies ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-mou-between-supervisor-and-fma>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "MOU Between Supervisor And FMA" ;
     rdfs:comment "Memorandum of Understanding between Supervisor and FMA" ;
-    concept:key "mouBetweenSupervisorAndFma" ;
-    concept:type xsd:boolean ;
-    concept:raw raw:mouBetweenSupervisorAndFma ;
+    data-element:key "mouBetweenSupervisorAndFma" ;
+    data-element:type xsd:boolean ;
+    data-element:raw raw:mouBetweenSupervisorAndFma ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-listed-at-the-adv-form>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Listed At The ADV Form" ;
-    concept:key "listedAtTheAdvForm" ;
-    concept:type xsd:boolean ;
-    concept:predicate legal-entity:hasADVForm ;
-    concept:raw raw:listedAtTheADVFormSec ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "listedAtTheAdvForm" ;
+    data-element:type xsd:boolean ;
+    data-element:predicate legal-entity:hasADVForm ;
+    data-element:raw raw:listedAtTheADVFormSec ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-domiciled-in-eu>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Domiciled In EU" ;
     rdfs:comment "Domiciled in an European Union country" ;
-    concept:key "domiciledInEU" ;
-    concept:type xsd:boolean ;
-    concept:raw raw:eu ;
-    concept:usedInUseCase <use-case-legal-entity-addresses> ;
+    data-element:key "domiciledInEU" ;
+    data-element:type xsd:boolean ;
+    data-element:raw raw:eu ;
+    data-element:usedInUseCase <use-case-legal-entity-addresses> ;
 .
 
 <concept-name-of-counterparty>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Name of Counterparty" ;
-    concept:key "nameOfCounterparty" ;
-    concept:type xsd:string ;
-    concept:raw raw:nameOfCounterparty ;
+    data-element:key "nameOfCounterparty" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:nameOfCounterparty ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-regulation-reporting-requirement>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Regulation Reporting Requirement" ;
     rdfs:comment "Reporting requirement of special regulation" ;
-    concept:key "regulationReportingRequirement" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "regulationReportingRequirement" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-regulation-reporting-requests>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Regulation Reporting Requests" ;
     rdfs:comment "Reporting requests of special regulation" ;
-    concept:key "regulationReportingRequests" ;
-    concept:type xsd:boolean ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "regulationReportingRequests" ;
+    data-element:type xsd:boolean ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-special-regulation>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Special Regulation" ;
-    concept:key "specialRegulation" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "specialRegulation" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-special-regulation-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Special Regulation Search Text" ;
     rdfs:comment "Search for special regulation by label" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-name-of-special-regulation>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Name Of Special Regulation" ;
-    concept:key "nameOfSpecialRegulation" ;
-    concept:type xsd:string ;
-    concept:raw raw:nameOfSpecialRegulation ;
+    data-element:key "nameOfSpecialRegulation" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:nameOfSpecialRegulation ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 
 <concept-contact-job-function>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Job Function" ;
-    concept:key "contactJobFunction" ;
-    concept:type xsd:anyURI ;
+    data-element:key "contactJobFunction" ;
+    data-element:type xsd:anyURI ;
 # todo  when we do the ldap transform rule to join the lem-legacy to people in ldap, do we add lines for the columns?
 # LAP>JAG what's the intent for these concept entries? seems to me that if they're declarative, but don't drive behaviour, they're
 # just rot prone documentation.
-# concept:raw              raw:hasComplianceOfficer ;
-    concept:predicate employment:hasJobFunction ;
-    concept:usedInUseCase <use-case-contacts> ;
+# data-element:raw              raw:hasComplianceOfficer ;
+    data-element:predicate employment:hasJobFunction ;
+    data-element:usedInUseCase <use-case-contacts> ;
 .
 
 <concept-contact-job-function-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Job Function Label" ;
-    concept:key "contactJobFunctionLabel" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
-    concept:usedInUseCase <use-case-contacts> ;
+    data-element:key "contactJobFunctionLabel" ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
+    data-element:usedInUseCase <use-case-contacts> ;
 .
 
 
 <concept-appointment-job-function>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment Job Function" ;
-    concept:key "appointmentJobFunction" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:function ;
-    concept:raw raw:function1 ;
-    concept:raw raw:function2 ;
-    concept:raw raw:function3 ;
-    concept:raw raw:function4 ;
-    concept:raw raw:function5 ;
-    concept:raw raw:function6 ;
-    concept:raw raw:function7 ;
-    concept:raw raw:function8 ;
-    concept:raw raw:function9 ;
-    concept:raw raw:function10 ;
-    concept:raw raw:function11 ;
-    concept:raw raw:function12 ;
-    concept:predicate employment:hasJobFunction ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentJobFunction" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:function ;
+    data-element:raw raw:function1 ;
+    data-element:raw raw:function2 ;
+    data-element:raw raw:function3 ;
+    data-element:raw raw:function4 ;
+    data-element:raw raw:function5 ;
+    data-element:raw raw:function6 ;
+    data-element:raw raw:function7 ;
+    data-element:raw raw:function8 ;
+    data-element:raw raw:function9 ;
+    data-element:raw raw:function10 ;
+    data-element:raw raw:function11 ;
+    data-element:raw raw:function12 ;
+    data-element:predicate employment:hasJobFunction ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-appointment-job-function-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment Job Function Label" ;
-    concept:key "appointmentJobFunctionLabel" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentJobFunctionLabel" ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-board-member-term-of-office>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Board Member Term Of Office" ;
-    concept:key "boardMemberTermOfOffice" ;
-    concept:type xsd:string ;
-    concept:raw raw:termOfOffice ;
-    concept:raw raw:termOfOffice1 ;
-    concept:raw raw:termOfOffice2 ;
-    concept:raw raw:termOfOffice3 ;
-    concept:raw raw:termOfOffice4 ;
-    concept:raw raw:termOfOffice5 ;
-    concept:raw raw:termOfOffice6 ;
-    concept:raw raw:termOfOffice8 ;
-    concept:raw raw:termOfOffice9 ;
-    concept:raw raw:termOfOffice10 ;
-    concept:raw raw:termOfOffice11 ;
-    concept:raw raw:termOfOffice12 ;
+    data-element:key "boardMemberTermOfOffice" ;
+    data-element:type xsd:string ;
+    data-element:raw raw:termOfOffice ;
+    data-element:raw raw:termOfOffice1 ;
+    data-element:raw raw:termOfOffice2 ;
+    data-element:raw raw:termOfOffice3 ;
+    data-element:raw raw:termOfOffice4 ;
+    data-element:raw raw:termOfOffice5 ;
+    data-element:raw raw:termOfOffice6 ;
+    data-element:raw raw:termOfOffice8 ;
+    data-element:raw raw:termOfOffice9 ;
+    data-element:raw raw:termOfOffice10 ;
+    data-element:raw raw:termOfOffice11 ;
+    data-element:raw raw:termOfOffice12 ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-directorship>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Directorship" ;
-    concept:key "directorship" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass employment:Directorship ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "directorship" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass employment:Directorship ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-contact>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact" ;
-    concept:key "contact" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass employment:Contact ;
-    concept:usedInUseCase <use-case-contacts> ;
+    data-element:key "contact" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass employment:Contact ;
+    data-element:usedInUseCase <use-case-contacts> ;
 .
 
 <concept-directorship-date-of-last-election>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Directorship Date Of Last Election" ;
-    concept:key "directorshipDateOfLastElection" ;
-    concept:type xsd:dateTime ;
-    concept:predicate employment:hasDateOfLastElection ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "directorshipDateOfLastElection" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate employment:hasDateOfLastElection ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-appointment-start-date>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment Start Date" ;
-    concept:key "appointmentStartDate" ;
-    concept:type xsd:dateTime ;
-    concept:predicate temporality:hasStartDate ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentStartDate" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate temporality:hasStartDate ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-appointment-end-date>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment End Date" ;
-    concept:key "appointmentEndDate" ;
-    concept:type xsd:dateTime ;
-    concept:predicate temporality:hasEndDate ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentEndDate" ;
+    data-element:type xsd:dateTime ;
+    data-element:predicate temporality:hasEndDate ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-appointment-status>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment Status" ;
-    concept:key "appointmentStatus" ;
-    concept:type xsd:anyURI ;
-    concept:raw raw:statusOfBodMember ;
-    concept:raw raw:statusOfBodMember1 ;
-    concept:raw raw:statusOfBodMember2 ;
-    concept:raw raw:statusOfBodMember3 ;
-    concept:raw raw:statusOfBodMember4 ;
-    concept:raw raw:statusOfBodMember5 ;
-    concept:raw raw:statusOfBodMember6 ;
-    concept:raw raw:statusOfBodMember7 ;
-    concept:raw raw:statusOfBodMember8 ;
-    concept:raw raw:statusOfBodMember9 ;
-    concept:raw raw:statusOfBodMember10 ;
-    concept:raw raw:statusOfBodMember11 ;
-    concept:raw raw:statusOfBodMember12 ;
-    concept:predicate employment:hasStatus ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentStatus" ;
+    data-element:type xsd:anyURI ;
+    data-element:raw raw:statusOfBodMember ;
+    data-element:raw raw:statusOfBodMember1 ;
+    data-element:raw raw:statusOfBodMember2 ;
+    data-element:raw raw:statusOfBodMember3 ;
+    data-element:raw raw:statusOfBodMember4 ;
+    data-element:raw raw:statusOfBodMember5 ;
+    data-element:raw raw:statusOfBodMember6 ;
+    data-element:raw raw:statusOfBodMember7 ;
+    data-element:raw raw:statusOfBodMember8 ;
+    data-element:raw raw:statusOfBodMember9 ;
+    data-element:raw raw:statusOfBodMember10 ;
+    data-element:raw raw:statusOfBodMember11 ;
+    data-element:raw raw:statusOfBodMember12 ;
+    data-element:predicate employment:hasStatus ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-appointment-status-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointment Status Label" ;
-    concept:key "appointmentStatusLabel" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointmentStatusLabel" ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-currency-tag>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Currency Tag" ;
-    concept:key "currencyTag" ;
-    concept:type xsd:string ;
+    data-element:key "currencyTag" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-currency-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Currency Label" ;
-    concept:key "currencyLabel" ;
-    concept:type xsd:string ;
+    data-element:key "currencyLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-currencies> ;
+    data-element:usedInUseCase <use-case-currencies> ;
 .
 
 <concept-addition-or-removal>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Addition Or Removal" ;
-    concept:key "additionOrRemoval" ;
-    concept:type xsd:anyURI ;
+    data-element:key "additionOrRemoval" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
 .
 
 <concept-subject>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subject" ;
-    concept:key "subject" ;
-    concept:type xsd:anyURI ;
+    data-element:key "subject" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
 .
 
 <concept-predicate>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Predicate" ;
-    concept:key "predicate" ;
-    concept:type xsd:anyURI ;
+    data-element:key "predicate" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate class" ;
 .
 
 <concept-object>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Object" ;
-    concept:key "object" ;
-    concept:type xsd:string ;
+    data-element:key "object" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-object-iri>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Object IRI" ;
-    concept:key "object" ;
-    concept:type xsd:anyURI ;
+    data-element:key "object" ;
+    data-element:type xsd:anyURI ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
 .
 
 <concept-object-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Object Type" ;
     rdfs:comment "the literal type of the string encoded in object" ;
-    concept:key "objectType" ;
-    concept:type xsd:anyURI ;
+    data-element:key "objectType" ;
+    data-element:type xsd:anyURI ;
 .
 
 
 <concept-city>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "City" ;
-    concept:key "city" ;
-    concept:type xsd:anyURI ;
-    concept:predicate fibo-fnd-plc-loc:hasMunicipality ;
-    concept:raw raw:city ;
-    concept:usedInUseCase <use-case-cities> ;
+    data-element:key "city" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate fibo-fnd-plc-loc:hasMunicipality ;
+    data-element:raw raw:city ;
+    data-element:usedInUseCase <use-case-cities> ;
 .
 
 <concept-city-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "City Label" ;
-    concept:key "cityLabel" ;
-    concept:type xsd:string ;
+    data-element:key "cityLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-cities> ;
+    data-element:usedInUseCase <use-case-cities> ;
 .
 
 <concept-country>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country" ;
-    concept:key "country" ;
-    concept:type xsd:anyURI ;
-    concept:predicate gleif-base:hasCountry ;
-    concept:raw raw:country ;
-    concept:usedInUseCase <use-case-cities> ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:key "country" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate gleif-base:hasCountry ;
+    data-element:raw raw:country ;
+    data-element:usedInUseCase <use-case-cities> ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-country-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Country Label" ;
-    concept:key "countryLabel" ;
-    concept:type xsd:string ;
+    data-element:key "countryLabel" ;
+    data-element:type xsd:string ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-cities> ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:usedInUseCase <use-case-cities> ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-city-search-text>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "City Search Text" ;
-    concept:key "searchText" ;
-    concept:type xsd:string ;
+    data-element:key "searchText" ;
+    data-element:type xsd:string ;
     rdfs:comment "City search includes English name, region and country name" ;
     skos:editorialNote "TODO: Link to the appropriate property" ;
-    concept:usedInUseCase <use-case-cities> ;
+    data-element:usedInUseCase <use-case-cities> ;
 .
 
 <concept-workflow-instance>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance" ;
-    concept:key "workflowInstance" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstance" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-occurrence-item>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Occurrence Item" ;
-    concept:key "workflowOccurrenceItem" ;
-    concept:predicate wfi:hasOccurrenceItem ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "workflowOccurrenceItem" ;
+    data-element:predicate wfi:hasOccurrenceItem ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-workflow-occurrence-event-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Occurrence Event Type" ;
-    concept:key "workflowOccurrenceEventType" ;
-    concept:predicate wfi:hasOccurrenceEventType ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "workflowOccurrenceEventType" ;
+    data-element:predicate wfi:hasOccurrenceEventType ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-as-at>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "As At" ;
-    concept:key "asAt" ;
-    concept:predicate prov:atTime ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "asAt" ;
+    data-element:predicate prov:atTime ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-event-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Event Time" ;
-    concept:key "eventTime" ;
-    concept:predicate prov:atTime ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "eventTime" ;
+    data-element:predicate prov:atTime ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-subject-of-change>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Subject Of Change" ;
-    concept:key "subjectOfChange" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "subjectOfChange" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-template-body>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Template Body" ;
-    concept:key "notificationTemplateBody" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "notificationTemplateBody" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-activity-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Activity Comment" ;
-    concept:key "workflowActivityComment" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowActivityComment" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-definition>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Definition" ;
-    concept:key "workflowDefinition" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowDefinition" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-definition-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Definiton Label" ;
-    concept:key "workflowDefinitionLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowDefinitionLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-instance-primary-item>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Primary Item" ;
-    concept:key "workflowInstancePrimaryItem" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstancePrimaryItem" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-instance-active-stage>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Active Stage" ;
-    concept:key "workflowInstanceActiveStage" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceActiveStage" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 
 <concept-workflow-stage-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Stage Label" ;
-    concept:key "workflowStageLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "workflowStageLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-workflow-activity-stage>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Activity Stage" ;
-    concept:key "workflowActivityStage" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowActivityStage" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-from-stage>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "From Stage" ;
-    concept:key "fromStage" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "fromStage" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-display-order>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Display Order" ;
-    concept:key "displayOrder" ;
-    concept:type xsd:integer ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "displayOrder" ;
+    data-element:type xsd:integer ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-to-stage>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "To Stage" ;
-    concept:key "toStage" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "toStage" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-workflow-milestone>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Milestone" ;
-    concept:key "workflowMilestone" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>
+    data-element:key "workflowMilestone" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>
 .
 
 <concept-workflow-instance-history>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance History" ;
-    concept:key "workflowInstanceHistory" ;
-    concept:type xsd:anyURI ;
-    concept:predicate wfi:hasWorkflowInstance ;
+    data-element:key "workflowInstanceHistory" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate wfi:hasWorkflowInstance ;
 # actually the inverse of this property
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-instance-initiator>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Initiator" ;
-    concept:key "workflowInstanceInitiator" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "workflowInstanceInitiator" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-workflow-instance-start-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Start Time" ;
-    concept:key "workflowInstanceStartTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceStartTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-approved-at-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Approved At Time" ;
-    concept:key "workflowInstanceApprovalTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceApprovalTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-server-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Server Time" ;
-    concept:key "serverTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "serverTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-workflow-approval-comment>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Approval Comment" ;
-    concept:key "workflowInstanceApprovalComment" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceApprovalComment" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-instance-current-state>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Current State" ;
-    concept:key "workflowInstanceCurrentState" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceCurrentState" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-workflow-instance-current-state-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Current State Label" ;
-    concept:key "workflowInstanceCurrentStateLabel" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "workflowInstanceCurrentStateLabel" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-workflow-instance-current-state-input>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Workflow Instance Current State Input" ;
-    concept:key "workflowInstanceCurrentStateInput" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
+    data-element:key "workflowInstanceCurrentStateInput" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-workflow>, <use-case-legal-entities> ;
 .
 
 <concept-organizational-unit>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Organizational Unit" ;
-    concept:key "organizationalUnit" ;
-    concept:predicate organization:hasSubUnits ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:key "organizationalUnit" ;
+    data-element:predicate organization:hasSubUnits ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-organizational-unit-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Organizational Unit Label" ;
-    concept:key "organizationalUnitLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-business-registration> ;
+    data-element:key "organizationalUnitLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-business-registration> ;
 .
 
 <concept-fund-contract-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Contract Type" ;
-    concept:key "fundContractType" ;
-    concept:predicate fin-reg:hasFundContractType ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "fundContractType" ;
+    data-element:predicate fin-reg:hasFundContractType ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-fund-contract-type-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Contract Type Label" ;
-    concept:key "fundContractTypeLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "fundContractTypeLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-fund-contract-start-date>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Contract Start Date" ;
-    concept:key "fundContractStartDate" ;
-    concept:predicate temporality:hasStartDate ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "fundContractStartDate" ;
+    data-element:predicate temporality:hasStartDate ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-primary-party>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Primary Party" ;
-    concept:key "primaryParty" ;
-    concept:type xsd:anyURI ;
-    concept:predicate organization:hasPrimaryParty ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "primaryParty" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate organization:hasPrimaryParty ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-counter-party>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Counter Party" ;
-    concept:key "counterParty" ;
-    concept:type xsd:anyURI ;
-    concept:predicate organization:hasCounterparty ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "counterParty" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate organization:hasCounterparty ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-fund-advisor-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Advisor Name" ;
-    concept:key "fundAdvisorName" ;
-    concept:type xsd:string ;
-    concept:predicate ident:hasName ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "fundAdvisorName" ;
+    data-element:type xsd:string ;
+    data-element:predicate ident:hasName ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 
 <concept-fund-advisory-relationship>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Advisory Relationship" ;
-    concept:key "fundAdvisoryRelationship" ;
-    concept:predicate rdf:type ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-compliance> ;
+    data-element:key "fundAdvisoryRelationship" ;
+    data-element:predicate rdf:type ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-compliance> ;
 .
 
 <concept-fund-advisory-agreement-in-place>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Fund Advisory Aggrement In Place" ;
-    concept:key "hasFundAdvisoryAgreement" ;
-    concept:type xsd:boolean ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:key "hasFundAdvisoryAgreement" ;
+    data-element:type xsd:boolean ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-appointer>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointer" ;
-    concept:key "appointer" ;
-    concept:type xsd:anyURI ;
-    concept:predicate employment:hasAppointer ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointer" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate employment:hasAppointer ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-director>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Director" ;
-    concept:key "director" ;
-    concept:type xsd:anyURI ;
-    concept:predicate employment:hasAppointee ;
-    concept:usedInUseCase <use-case-directorships>, <use-case-search> ;
+    data-element:key "director" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate employment:hasAppointee ;
+    data-element:usedInUseCase <use-case-directorships>, <use-case-search> ;
 .
 
 <concept-director-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Director Name" ;
-    concept:key "directorName" ;
+    data-element:key "directorName" ;
     rdfs:comment "the name of a director" ;
-    concept:type xsd:string ;
-    concept:predicate ident:hasName ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:type xsd:string ;
+    data-element:predicate ident:hasName ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-contact-person>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person" ;
-    concept:key "contact" ;
-    concept:type xsd:anyURI ;
-    concept:predicate employment:hasAppointee ;
-    concept:usedInUseCase <use-case-contacts>, <use-case-search> ;
+    data-element:key "contact" ;
+    data-element:type xsd:anyURI ;
+    data-element:predicate employment:hasAppointee ;
+    data-element:usedInUseCase <use-case-contacts>, <use-case-search> ;
 .
 
 <concept-contact-person-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Contact Person Label" ;
-    concept:key "contactLabel" ;
+    data-element:key "contactLabel" ;
     rdfs:comment "Name of contact person" ;
-    concept:type xsd:string ;
-    concept:predicate rdfs:label ;
-    concept:usedInUseCase <use-case-legal-entity-details> ;
+    data-element:type xsd:string ;
+    data-element:predicate rdfs:label ;
+    data-element:usedInUseCase <use-case-legal-entity-details> ;
 .
 
 <concept-appointee>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Appointee" ;
-    concept:key "appointee" ;
-    concept:rdfsClass legal-entity:NaturalPerson ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-directorships> ;
+    data-element:key "appointee" ;
+    data-element:rdfsClass legal-entity:NaturalPerson ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-directorships> ;
 .
 
 <concept-has-appointee>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Has Appointee" ;
-    concept:key "hasAppointee" ;
-    concept:predicate employment:hasAppointee ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "hasAppointee" ;
+    data-element:predicate employment:hasAppointee ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-internal-user-id-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Internal User ID Label" ;
-    concept:key "internalUserIdLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "internalUserIdLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-user-account>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "User" ;
-    concept:key "user" ;
-    concept:rdfsClass user-account:UserAccount ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "user" ;
+    data-element:rdfsClass user-account:UserAccount ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-user-group>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "User Group" ;
-    concept:key "userGroup" ;
-    concept:rdfsClass user-account:UserGroup ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "userGroup" ;
+    data-element:rdfsClass user-account:UserGroup ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-user-group-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "User Group Email" ;
-    concept:key "userGroupEmail" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "userGroupEmail" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-initiator>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Initiator" ;
-    concept:key "initiator" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "initiator" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 
 <concept-initiator-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Initiator Email" ;
-    concept:key "initiatorEmail" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "initiatorEmail" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-company-owner-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Company Owner Email" ;
-    concept:key "companyOwnerEmail" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "companyOwnerEmail" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-rejector-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Rejector Name" ;
-    concept:key "rejectorName" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "rejectorName" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-rejector-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "rejector Email" ;
-    concept:key "rejectorEmail" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "rejectorEmail" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-notification-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Notification Type" ;
-    concept:key "notificationType" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-management-notification> ;
+    data-element:key "notificationType" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-management-notification> ;
 .
 
 <concept-person-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Person Email" ;
-    concept:key "personEmail" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase
+    data-element:key "personEmail" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase
         <use-case-legal-entity-management-notification>,
         <use-case-list-management>,
         <use-case-legal-entities> ;
 .
 
 <concept-vcard>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Vcard" ;
-    concept:key "vcard" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass vcard:VCard ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "vcard" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass vcard:VCard ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-vcard-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Vcard Type" ;
-    concept:key "vcardType" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass vcard:Type ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "vcardType" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass vcard:Type ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-telephone-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Telephone Type" ;
-    concept:key "telephoneType" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass vcard:TelephoneType ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "telephoneType" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass vcard:TelephoneType ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-telephone-number>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Telephone Number" ;
-    concept:key "telephoneNumber" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "telephoneNumber" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-email>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Email" ;
-    concept:key "email" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass vcard:Email ;
-    concept:usedInUseCase <use-case-list-management> ;
+    data-element:key "email" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass vcard:Email ;
+    data-element:usedInUseCase <use-case-list-management> ;
 .
 
 <concept-department-code>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Department Code" ;
-    concept:key "departmentCode" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entities> ;
+    data-element:key "departmentCode" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entities> ;
 .
 
 <concept-user-group-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "User Group Label" ;
-    concept:key "userGroupLabel" ;
-    concept:predicate rdfs:label ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "userGroupLabel" ;
+    data-element:predicate rdfs:label ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-authorization-rule>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Authorization Rule" ;
-    concept:key "authorizationRule" ;
-    concept:rdfsClass auth:AuthorizationRule ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-identity> ;
+    data-element:key "authorizationRule" ;
+    data-element:rdfsClass auth:AuthorizationRule ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-identity> ;
 .
 
 <concept-event>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Event" ;
     rdfs:comment "A workflow event" ;
-    concept:key "event" ;
-    concept:type xsd:anyURI ;
+    data-element:key "event" ;
+    data-element:type xsd:anyURI ;
 .
 
 <concept-unreviewed-change-event>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Unreviewed Change Event" ;
-    concept:key "unreviewedChangeEvent" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass wfi:EventOccurrence ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "unreviewedChangeEvent" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass wfi:EventOccurrence ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-user-submission-event>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "User Submission Event" ;
-    concept:key "userSubmissionEvent" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass wfi:EventOccurrence ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "userSubmissionEvent" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass wfi:EventOccurrence ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-approved-event>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Approved Event" ;
-    concept:key "approvedEvent" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass wfi:EventOccurrence ;
-    concept:usedInUseCase <use-case-workflow> ;
+    data-element:key "approvedEvent" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass wfi:EventOccurrence ;
+    data-element:usedInUseCase <use-case-workflow> ;
 .
 
 <concept-event-status>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Event Status" ;
     rdfs:comment "A workflow event status" ;
-    concept:key "eventStatus" ;
-    concept:type xsd:anyURI ;
+    data-element:key "eventStatus" ;
+    data-element:type xsd:anyURI ;
 .
 
 
 <concept-event-icon>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Event Icon" ;
     rdfs:comment "An icon IRI" ;
-    concept:key "eventIcon" ;
-    concept:type xsd:anyURI ;
+    data-element:key "eventIcon" ;
+    data-element:type xsd:anyURI ;
 .
 
 <concept-event-label>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "event Label" ;
-    concept:key "eventLabel" ;
-    concept:type xsd:string ;
+    data-element:key "eventLabel" ;
+    data-element:type xsd:string ;
 .
 
 <concept-file-upload>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "File Upload" ;
-    concept:key "fileUpload" ;
-    concept:type xsd:anyURI ;
-#  concept:rdfsClass file:FileUpload ; # todo @PER how do we want to model this?
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "fileUpload" ;
+    data-element:type xsd:anyURI ;
+#  data-element:rdfsClass file:FileUpload ; # todo @PER how do we want to model this?
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-document-category>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Document Category" ;
-    concept:key "documentCategory" ;
+    data-element:key "documentCategory" ;
     rdfs:comment "The business category for this document" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-uploader>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Uploader" ;
     rdfs:comment "Person who uploaded" ;
-    concept:key "uploader" ;
-    concept:type xsd:anyURI ;
-    concept:rdfsClass legal-entity:LegalPerson ;
+    data-element:key "uploader" ;
+    data-element:type xsd:anyURI ;
+    data-element:rdfsClass legal-entity:LegalPerson ;
 .
 
 <concept-s3-bucket>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "S3 Bucket" ;
-    concept:key "s3Bucket" ;
-    concept:type xsd:string ;
+    data-element:key "s3Bucket" ;
+    data-element:type xsd:string ;
 .
 
 <concept-s3-object>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "S3 Object" ;
-    concept:key "s3Object" ;
-    concept:type xsd:string ;
+    data-element:key "s3Object" ;
+    data-element:type xsd:string ;
 .
 
 <concept-s3-presigned-fields>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "S3 Presigned Fields" ;
     rdfs:comment "S3 presigned url gives us json fields to pass on subsequent calls, this is them" ;
-    concept:key "presignedFields" ;
-    concept:type xsd:string ;
+    data-element:key "presignedFields" ;
+    data-element:type xsd:string ;
 .
 
 <concept-file-size>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "File Size" ;
-    concept:key "fileSize" ;
-    concept:type xsd:integer ;
+    data-element:key "fileSize" ;
+    data-element:type xsd:integer ;
 .
 
 
 <concept-upload-time>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Upload Time" ;
-    concept:key "uploadTime" ;
-    concept:type xsd:dateTime ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "uploadTime" ;
+    data-element:type xsd:dateTime ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 
 <concept-source-file-name>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Source File Name" ;
-    concept:key "sourceFilename" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "sourceFilename" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 
 <concept-mime-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Mime Type" ;
-    concept:key "mimeType" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "mimeType" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-md5-sum>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "MD5 SUM" ;
     rdfs:comment "Hexdigest of the md5sum of the complete file" ;
-    concept:key "md5sum" ;
-    concept:type xsd:string ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "md5sum" ;
+    data-element:type xsd:string ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-entity-document>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Entity Document" ;
     rdfs:comment "Relationship between an entity and a document in the psvc-document" ;
-    concept:key "entityDocument" ;
-    concept:type xsd:anyURI ;
-    concept:usedInUseCase <use-case-legal-entity-documents> ;
+    data-element:key "entityDocument" ;
+    data-element:type xsd:anyURI ;
+    data-element:usedInUseCase <use-case-legal-entity-documents> ;
 .
 
 <concept-limit>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Limit" ;
     rdfs:comment "Sparql limit" ;
-    concept:key "limit" ;
-    concept:type xsd:integer ;
+    data-element:key "limit" ;
+    data-element:type xsd:integer ;
 .
 
 <concept-offset>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Offset" ;
     rdfs:comment "Sparql offset" ;
-    concept:key "offset" ;
-    concept:type xsd:integer ;
+    data-element:key "offset" ;
+    data-element:type xsd:integer ;
 .
 
 <concept-validation-failure-message>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Validation Failure Message" ;
     rdfs:comment "Validation message" ;
-    concept:key "validationFailureMessage" ;
-    concept:type xsd:string ;
+    data-element:key "validationFailureMessage" ;
+    data-element:type xsd:string ;
 .
 
 <concept-validation-rule-type>
-    a concept:DataElementConcept ;
+    a data-element:DataElement ;
     rdfs:label "Validation Rule Type" ;
-    concept:key "validationRuleType" ;
-    concept:type xsd:anyURI ;
+    data-element:key "validationRuleType" ;
+    data-element:type xsd:anyURI ;
 .

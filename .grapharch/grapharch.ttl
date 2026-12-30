@@ -1,0 +1,5 @@
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
+
+# Family "Rust libraries", described in https://github.com/legra-ai/.github/blob/main/.grapharch/families.ttl
+<https://github.com/legra-ai/ekg-rs> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
